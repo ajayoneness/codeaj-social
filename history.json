@@ -121,7 +121,28 @@
         "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@61ecdb8b165c8e598ed8490a252016eab1cfc9cf/posts/2026-11-28-python-fstring-debug/reel.mp4",
         "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@61ecdb8b165c8e598ed8490a252016eab1cfc9cf/posts/2026-11-28-python-fstring-debug/cover.jpg"
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "day": "Sun",
+      "type": "story",
+      "slug": "2026-11-29-sunday-quiz-story",
+      "topic": "Sunday Python quiz story: a=[1,2]; b=a; b.append(3); print(a) -> [1, 2, 3] (B). Lists are shared by reference",
+      "style": "pop",
+      "cta": "Reply A or B",
+      "media_id": "18137149408808812",
+      "posted_at_ist": "19:30",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@2abe333168694b187fa6aa992fb97a2d3e606cb3/posts/2026-11-29-sunday-quiz-story/story.jpg"
+      ]
     }
   ],
-  "weekly_notes": []
+  "weekly_notes": [
+    {
+      "week_ending": "2026-11-29",
+      "data": "Windsor get_data last 7 days (as of Nov 29 19:30 IST)",
+      "note": "Best: Git cheat sheet carousel (Nov 26) reach 317, views 384, 1 share. Terminal tricks reel reach 99, 1 save; f-string reel reach 43. Quiz carousel and both news carousels reached only 4-6 people; they went out on days with 2-3 posts, which likely split reach. 0 comments on any post, so CTA keywords are not converting yet.",
+      "next_week": "One feed post per day only. Lead with save-worthy cheat-sheet/reference hooks (Git worked best); make reels practical commands/tips. Use simpler comment prompts (one-word answers, A/B) instead of keyword CTAs. Monday quiz: reveal answer to Sunday story (B: [1, 2, 3])."
+    }
+  ]
 }

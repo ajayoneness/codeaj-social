@@ -1,0 +1,13 @@
+{
+  "type": "story",
+  "slug": "2026-11-29-sunday-quiz-story",
+  "style": "pop",
+  "caption": "",
+  "scenes": [
+    {
+      "text": "a = [1, 2]; b = a; b.append(3); print(a)",
+      "sub": "Sunday Python quiz. A is [1, 2]. B is [1, 2, 3]. Which one?"
+    }
+  ],
+  "cta": "Reply A or B"
+}

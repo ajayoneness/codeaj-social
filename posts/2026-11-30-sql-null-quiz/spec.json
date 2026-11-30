@@ -1,0 +1,68 @@
+{
+  "type": "carousel",
+  "slug": "2026-11-30-sql-null-quiz",
+  "style": "minimal",
+  "slides": [
+    {
+      "kicker": "SQL quiz",
+      "title": "Most students get this SQL wrong",
+      "body": "Two questions. One sneaky NULL. Swipe and guess before you peek."
+    },
+    {
+      "kicker": "Question 1",
+      "title": "Guess the output",
+      "code": "-- students.marks:\n-- 90, NULL, 75, NULL\n\nSELECT COUNT(*),\n       COUNT(marks),\n       AVG(marks)\nFROM students;",
+      "options": [
+        "4 | 4 | 41.25",
+        "4 | 2 | 82.5",
+        "2 | 2 | 82.5"
+      ]
+    },
+    {
+      "kicker": "Answer 1",
+      "title": "B) 4 | 2 | 82.5",
+      "points": [
+        "COUNT(*) counts every row: 4",
+        "COUNT(marks) skips NULLs: 2",
+        "AVG ignores NULLs: (90+75)/2"
+      ]
+    },
+    {
+      "kicker": "Question 2",
+      "title": "Now this one",
+      "code": "-- same table:\n-- 90, NULL, 75, NULL\n\nSELECT COUNT(*)\nFROM students\nWHERE marks != 90;",
+      "options": [
+        "3",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "kicker": "Answer 2",
+      "title": "B) Only 1 row",
+      "points": [
+        "NULL != 90 is unknown, not true",
+        "Rows with NULL marks are filtered out",
+        "Want them? Add OR marks IS NULL"
+      ]
+    },
+    {
+      "kicker": "Save this",
+      "title": "NULL is not a value. It means unknown.",
+      "points": [
+        "Check NULLs with IS NULL",
+        "Never with = NULL or != NULL"
+      ]
+    },
+    {
+      "title": "Want more SQL quizzes?",
+      "body": "Comment SQL and we will send you our viva-ready SQL questions."
+    }
+  ],
+  "cta": "Comment SQL",
+  "review": {
+    "name": "Ganesh Sawant",
+    "text": "The team was very professional, supportive, and helpful throughout the entire project. They explained everything clearly."
+  },
+  "caption": "Most students get this SQL question wrong. Did you? 🤔\n\nCOUNT(*) counts every row, but COUNT(column) and AVG() quietly skip NULLs. And WHERE marks != 90 never matches a NULL row, because comparing with NULL gives 'unknown', not true.\n\nWhat did you answer for Question 1 and Question 2? Drop your answers in the comments 👇\n\nComment SQL for more viva-ready SQL questions. Save this for your next interview.\n\n#sql #sqlquiz #btechcse #bcaproject #codingquiz #codeaj"
+}

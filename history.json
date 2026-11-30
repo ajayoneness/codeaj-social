@@ -135,6 +135,27 @@
       "urls": [
         "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@2abe333168694b187fa6aa992fb97a2d3e606cb3/posts/2026-11-29-sunday-quiz-story/story.jpg"
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "day": "Mon",
+      "type": "carousel",
+      "slug": "2026-11-30-sql-null-quiz",
+      "topic": "SQL quiz guess the output: COUNT(*) vs COUNT(col) vs AVG with NULLs -> 4|2|82.5; WHERE marks != 90 skips NULL rows -> 1",
+      "style": "minimal",
+      "cta": "Comment SQL",
+      "media_id": "18118025066032688",
+      "story_media_id": "17890857093623493",
+      "permalink": "https://www.instagram.com/p/DgW0bSLjrL9/",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@4b49a7c6d48c3d1dcd49a8eae9118b04387c426f/posts/2026-11-30-sql-null-quiz/slide_01.jpg",
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@4b49a7c6d48c3d1dcd49a8eae9118b04387c426f/posts/2026-11-30-sql-null-quiz/slide_02.jpg",
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@4b49a7c6d48c3d1dcd49a8eae9118b04387c426f/posts/2026-11-30-sql-null-quiz/slide_03.jpg",
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@4b49a7c6d48c3d1dcd49a8eae9118b04387c426f/posts/2026-11-30-sql-null-quiz/slide_04.jpg",
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@4b49a7c6d48c3d1dcd49a8eae9118b04387c426f/posts/2026-11-30-sql-null-quiz/slide_05.jpg",
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@4b49a7c6d48c3d1dcd49a8eae9118b04387c426f/posts/2026-11-30-sql-null-quiz/slide_06.jpg",
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@4b49a7c6d48c3d1dcd49a8eae9118b04387c426f/posts/2026-11-30-sql-null-quiz/slide_07.jpg"
+      ]
     }
   ],
   "weekly_notes": [

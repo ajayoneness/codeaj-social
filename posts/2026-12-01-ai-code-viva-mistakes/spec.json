@@ -1,0 +1,40 @@
+{
+  "type": "reel",
+  "slug": "2026-12-01-ai-code-viva-mistakes",
+  "style": "classic",
+  "voice": "bf_emma",
+  "cta": "Comment VIVA",
+  "scenes": [
+    {
+      "text": "AI wrote your project code?",
+      "sub": "Read this before your viva",
+      "vo": "AI wrote your project code? Good. Now can you explain it?"
+    },
+    {
+      "text": "Mistake 1: copying code you can't read",
+      "sub": "Ask AI to explain it line by line",
+      "vo": "Mistake one. Pasting code you can't read. Ask the AI to explain every line in simple words."
+    },
+    {
+      "text": "Mistake 2: never running it yourself",
+      "sub": "Break it, fix it, run it again",
+      "vo": "Mistake two. Never running it yourself. Change a value, break it, and fix it again."
+    },
+    {
+      "text": "Mistake 3: no answer for \"why?\"",
+      "sub": "Why this algorithm? Why this database?",
+      "vo": "Mistake three. No answer for why. Your examiner will ask why you chose this approach."
+    },
+    {
+      "text": "Explain it back in your own words",
+      "sub": "If you can teach it, you can defend it",
+      "vo": "So explain it back in your own words. If you can teach it, you can defend it."
+    },
+    {
+      "text": "Comment VIVA",
+      "sub": "Get our viva prep questions",
+      "vo": "Comment viva, and we'll send you our viva prep questions."
+    }
+  ],
+  "caption": "AI can write your code. Who explains it in the viva? 🤔\n\n3 mistakes students make with AI-written project code:\n1. Copying code they can't read\n2. Never running and breaking it themselves\n3. No answer when the examiner asks \"why?\"\n\nFix: make the AI explain every line, then explain it back in your own words.\n\nWhich viva question scares you most? Tell us below 👇\nComment VIVA for our viva prep questions.\n\n#finalyearproject #btechcse #bcaproject #aiprojects #codeaj #vivaprep"
+}

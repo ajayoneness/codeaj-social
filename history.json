@@ -156,6 +156,23 @@
         "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@4b49a7c6d48c3d1dcd49a8eae9118b04387c426f/posts/2026-11-30-sql-null-quiz/slide_06.jpg",
         "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@4b49a7c6d48c3d1dcd49a8eae9118b04387c426f/posts/2026-11-30-sql-null-quiz/slide_07.jpg"
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "day": "Tue",
+      "type": "reel",
+      "slug": "2026-12-01-ai-code-viva-mistakes",
+      "topic": "AI for devs: 3 mistakes students make with AI-written project code (copying unread code, never running/breaking it, no answer for 'why?') -> explain it back in your own words",
+      "style": "classic",
+      "structure": "3 mistakes",
+      "cta": "Comment VIVA",
+      "media_id": "17970077304248219",
+      "story_media_id": "17875325394647416",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@c61cc390a91ecb77750b59659149b7d299009c3c/posts/2026-12-01-ai-code-viva-mistakes/reel.mp4",
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@c61cc390a91ecb77750b59659149b7d299009c3c/posts/2026-12-01-ai-code-viva-mistakes/cover.jpg"
+      ],
+      "note": "projects.codeaj.com could not be fetched, so project-demo theme skipped"
     }
   ],
   "weekly_notes": [

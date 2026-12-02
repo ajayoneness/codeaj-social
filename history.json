@@ -173,6 +173,24 @@
         "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@c61cc390a91ecb77750b59659149b7d299009c3c/posts/2026-12-01-ai-code-viva-mistakes/cover.jpg"
       ],
       "note": "projects.codeaj.com could not be fetched, so project-demo theme skipped"
+    },
+    {
+      "date": "2026-12-02",
+      "day": "Wed",
+      "type": "reel",
+      "slug": "2026-12-02-vscode-shortcuts",
+      "topic": "VS Code trick: 3 shortcuts - F2 rename symbol, Ctrl+D next match multi-edit, Alt+Up/Down move line",
+      "style": "poster",
+      "structure": "numbered list",
+      "cta": "Comment VIVA",
+      "media_id": "18501380665110527",
+      "story_media_id": "18102792113661861",
+      "posted_at_ist": "20:00",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@9b089a1645a5f0f7c8ef87bb00d666eedfa4f2c8/posts/2026-12-02-vscode-shortcuts/reel.mp4",
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@9b089a1645a5f0f7c8ef87bb00d666eedfa4f2c8/posts/2026-12-02-vscode-shortcuts/cover.jpg"
+      ],
+      "note": "No major news found (search returned only old results); projects.codeaj.com not fetched"
     }
   ],
   "weekly_notes": [

@@ -1,0 +1,39 @@
+{
+  "type": "reel",
+  "slug": "2026-12-02-vscode-shortcuts",
+  "style": "poster",
+  "voice": "bf_emma",
+  "caption": "Still renaming a variable by hand, one place at a time? 😅\nThree VS Code shortcuts that save you minutes every day:\n• F2 renames a variable everywhere\n• Ctrl+D selects the next match, so you edit many at once\n• Alt+Up / Alt+Down moves a whole line (Cmd and Option on Mac)\nWhich one did you not know? Comment 1, 2 or 3 👇\nComment VIVA if you want viva prep tips for your project.\n\n#vscode #codingtips #programming #btechcse #codeaj #finalyearproject",
+  "scenes": [
+    {
+      "text": "Stop renaming variables by hand",
+      "vo": "Still renaming a variable by hand, one place at a time? Stop."
+    },
+    {
+      "text": "1. F2",
+      "sub": "Rename a symbol everywhere at once",
+      "vo": "One. Press F2 on a name. Type the new one. Every use is renamed."
+    },
+    {
+      "text": "2. Ctrl + D",
+      "sub": "Select the next match, edit them all",
+      "vo": "Two. Control D selects the next match. Press it again and again, then type once to edit them all."
+    },
+    {
+      "text": "3. Alt + ↑ / ↓",
+      "sub": "Move a whole line, no copy-paste",
+      "vo": "Three. Alt and the arrow keys move a whole line up or down. No cut and paste."
+    },
+    {
+      "text": "Which one did you not know?",
+      "sub": "Comment 1, 2 or 3",
+      "vo": "Which one did you not know? Comment one, two or three."
+    },
+    {
+      "text": "Comment VIVA",
+      "sub": "Project viva prep tips · projects.codeaj.com",
+      "vo": "Want viva prep tips for your project? Comment, viva."
+    }
+  ],
+  "cta": "Comment VIVA"
+}

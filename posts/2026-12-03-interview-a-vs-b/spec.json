@@ -1,0 +1,68 @@
+{
+  "type": "carousel",
+  "slug": "2026-12-03-interview-a-vs-b",
+  "style": "editorial",
+  "cta": "Comment VIVA",
+  "review": {
+    "name": "Ganesh Sawant",
+    "text": "The team was very professional, supportive, and helpful throughout the entire project. They explained everything clearly."
+  },
+  "slides": [
+    {
+      "kicker": "Interview prep",
+      "title": "5 \"A vs B\" questions interviewers ask",
+      "body": "Python, JavaScript, SQL, OS and DSA. Save this for revision."
+    },
+    {
+      "kicker": "Python",
+      "title": "List vs Tuple",
+      "code": "a = [1, 2]\na[0] = 9   # works\nt = (1, 2)\nt[0] = 9   # TypeError",
+      "points": [
+        "List: mutable, you can change it",
+        "Tuple: immutable, fixed once created"
+      ]
+    },
+    {
+      "kicker": "JavaScript",
+      "title": "== vs ===",
+      "code": "1 == \"1\"    // true\n1 === \"1\"   // false",
+      "points": [
+        "== converts types before comparing",
+        "=== checks type and value, no conversion"
+      ]
+    },
+    {
+      "kicker": "SQL",
+      "title": "WHERE vs HAVING",
+      "code": "SELECT dept, COUNT(*)\nFROM emp\nWHERE active = 1\nGROUP BY dept\nHAVING COUNT(*) > 5;",
+      "points": [
+        "WHERE filters rows before grouping",
+        "HAVING filters groups after grouping"
+      ]
+    },
+    {
+      "kicker": "Operating systems",
+      "title": "Process vs Thread",
+      "body": "One running program can hold many threads.",
+      "points": [
+        "Process: has its own memory space",
+        "Thread: shares memory within its process"
+      ]
+    },
+    {
+      "kicker": "DSA",
+      "title": "Stack vs Queue",
+      "code": "s = [1, 2, 3]\ns.pop()      # 3\n\nfrom collections import deque\nq = deque([1, 2, 3])\nq.popleft()  # 1",
+      "points": [
+        "Stack: last in, first out",
+        "Queue: first in, first out"
+      ]
+    },
+    {
+      "kicker": "Your turn",
+      "title": "Which one would you struggle to explain?",
+      "body": "Comment VIVA with your answer. Save this and send it to a friend."
+    }
+  ],
+  "caption": "Can you explain these 5 \"A vs B\" interview questions without looking? 👀\n\nList vs Tuple, == vs ===, WHERE vs HAVING, Process vs Thread, Stack vs Queue. Short answers with code, made for quick revision before interviews and vivas.\n\nSave it, send it to your placement-prep friend, and tell us: which one trips you up? Comment VIVA with your answer.\n\n#codinginterview #placementpreparation #btechcse #bcaproject #finalyearproject #codeaj"
+}

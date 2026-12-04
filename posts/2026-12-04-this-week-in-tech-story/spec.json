@@ -1,0 +1,12 @@
+{
+  "type": "story",
+  "slug": "2026-12-04-this-week-in-tech-story",
+  "style": "terminal",
+  "scenes": [
+    {
+      "text": "Which will you try this week?",
+      "sub": "A: ty 1.0   B: git history squash   C: Ctrl+K. Reply!"
+    }
+  ],
+  "cta": "New post: This week in tech"
+}

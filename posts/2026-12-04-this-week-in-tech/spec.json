@@ -1,0 +1,70 @@
+{
+  "type": "carousel",
+  "slug": "2026-12-04-this-week-in-tech",
+  "style": "terminal",
+  "slides": [
+    {
+      "kicker": "This week in tech",
+      "title": "5 dev updates you missed",
+      "body": "Nov 28 to Dec 4, 2026. Swipe for the short version."
+    },
+    {
+      "kicker": "Python",
+      "title": "ty 1.0 is now stable",
+      "body": "Astral's Rust-based Python type checker and language server is ready for production use.",
+      "code": "uv tool install ty@latest",
+      "points": [
+        "Why: catch type bugs before running",
+        "Try it on your project"
+      ]
+    },
+    {
+      "kicker": "Git",
+      "title": "Git 2.98 preview is out",
+      "body": "The first release candidate adds a command that folds a range of commits into one.",
+      "code": "git history squash",
+      "points": [
+        "Why: tidier history before review",
+        "Release candidate: test, don't depend"
+      ]
+    },
+    {
+      "kicker": "GitHub",
+      "title": "New command palette for all",
+      "body": "GitHub's rebuilt command palette is now generally available.",
+      "code": "Ctrl+K  (Windows / Linux)\nCmd+K   (Mac)",
+      "points": [
+        "Why: less clicking around repos",
+        "Type > for command mode"
+      ]
+    },
+    {
+      "kicker": "GitHub OAuth",
+      "title": "Check your redirect URLs",
+      "body": "From Feb 1, 2027, GitHub rejects OAuth requests whose redirect URI has a fragment (#).",
+      "points": [
+        "Why: login with GitHub could break",
+        "Check your project's callback URL"
+      ]
+    },
+    {
+      "kicker": "Android",
+      "title": "Fake call alerts reach India",
+      "body": "Google says Android's fake call detection is expanding to India this month. It first launched on Android 12+ in June.",
+      "points": [
+        "Why: scam calls hit students too",
+        "Security makes a great project topic"
+      ]
+    },
+    {
+      "kicker": "Your turn",
+      "title": "Which one will you try?",
+      "body": "Comment a slide number from 2 to 6. Save this to try later."
+    }
+  ],
+  "cta": "Comment 2 to 6",
+  "review": {
+    "name": "Ganesh Sawant",
+    "text": "The team was very professional, supportive, and helpful throughout the entire project. They explained everything clearly."
+  }
+}

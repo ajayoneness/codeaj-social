@@ -215,6 +215,38 @@
         "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@035d4d73c348623f0b152d6a73b2685af3822f8c/posts/2026-12-03-interview-a-vs-b/slide_07.jpg"
       ],
       "note": "No clearly major news; Dec 1-2 items (Amazon Ergo, ty 1.0, Gemini 4 Live) are candidates for Friday, verify first"
+    },
+    {
+      "date": "2026-12-04",
+      "day": "Fri",
+      "type": "carousel",
+      "slug": "2026-12-04-this-week-in-tech",
+      "topic": "This week in tech: ty 1.0, Git 2.98-rc0 history squash, GitHub command palette GA, GitHub OAuth redirect URI fragments from Feb 1 2027, Android fake call detection to India",
+      "style": "terminal",
+      "structure": "one update per slide",
+      "cta": "Comment 2 to 6",
+      "media_id": "18106449488640899",
+      "story_media_id": "18027618902712630",
+      "permalink": "https://www.instagram.com/p/Dgh3r5LjIAB/",
+      "posted_at_ist": "19:30",
+      "news": true,
+      "source": [
+        "https://astral.sh/blog/ty-1.0",
+        "https://github.com/git/git/blob/master/Documentation/RelNotes/2.98.0.adoc",
+        "https://www.phoronix.com/news/Git-2.98-rc0",
+        "https://blog.github.com/changelog/feed/",
+        "https://blog.google/security/new-android-security-features-dec-2026/"
+      ],
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@03fb9877310cea0c05203d7743b523629c964f70/posts/2026-12-04-this-week-in-tech/slide_01.jpg",
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@03fb9877310cea0c05203d7743b523629c964f70/posts/2026-12-04-this-week-in-tech/slide_02.jpg",
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@03fb9877310cea0c05203d7743b523629c964f70/posts/2026-12-04-this-week-in-tech/slide_03.jpg",
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@03fb9877310cea0c05203d7743b523629c964f70/posts/2026-12-04-this-week-in-tech/slide_04.jpg",
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@03fb9877310cea0c05203d7743b523629c964f70/posts/2026-12-04-this-week-in-tech/slide_05.jpg",
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@03fb9877310cea0c05203d7743b523629c964f70/posts/2026-12-04-this-week-in-tech/slide_06.jpg",
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@03fb9877310cea0c05203d7743b523629c964f70/posts/2026-12-04-this-week-in-tech/slide_07.jpg",
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@4b7103417a2a9861e21004a446be132483dda818/posts/2026-12-04-this-week-in-tech-story/story.jpg"
+      ]
     }
   ],
   "weekly_notes": [

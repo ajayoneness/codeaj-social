@@ -1,0 +1,39 @@
+{
+  "type": "reel",
+  "slug": "2026-12-05-inside-a-mentorship-session",
+  "style": "pop",
+  "voice": "bf_emma",
+  "scenes": [
+    {
+      "text": "Code runs. Can you explain it?",
+      "sub": "Behind a CodeAj mentorship session",
+      "vo": "Your code runs. But can you actually explain it?"
+    },
+    {
+      "text": "Step 1: Project setup",
+      "sub": "Live on Google Meet or AnyDesk",
+      "vo": "Here is how our mentorship works. Step one, we set up your project together, live, on Google Meet or AnyDesk."
+    },
+    {
+      "text": "Step 2: Line-by-line walkthrough",
+      "sub": "Understand what each part does",
+      "vo": "Step two, we walk through the code line by line, so you know what each part does."
+    },
+    {
+      "text": "Step 3: Viva prep",
+      "sub": "Practise your answers out loud",
+      "vo": "Step three, viva prep. You practise explaining your choices out loud."
+    },
+    {
+      "text": "Rated 5.0 on Google",
+      "sub": "48 reviews",
+      "vo": "Students rate us five point zero on Google, from forty eight reviews."
+    },
+    {
+      "text": "Which step do you need?",
+      "vo": "Which step do you need most? Comment one, two, or three."
+    }
+  ],
+  "cta": "Comment 1, 2 or 3",
+  "caption": "Your code runs. But can you explain it? 👀\n\nInside a CodeAj mentorship session, live on Google Meet or AnyDesk:\n1. Project setup\n2. Line-by-line code walkthrough\n3. Viva prep\n\nWhich one do you need most? Comment 1, 2 or 3 👇\nMore at projects.codeaj.com\n\n#finalyearproject #btechcse #bcaproject #codeaj #vivapreparation"
+}

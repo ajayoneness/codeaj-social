@@ -266,6 +266,22 @@
         "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@20084255149c2c3a9ec2d85f7604917b1a75711c/posts/2026-12-05-inside-a-mentorship-session/cover.jpg"
       ],
       "note": "No clearly major news. Windsor reports a TRIAL plan."
+    },
+    {
+      "date": "2026-12-06",
+      "day": "Sun",
+      "type": "story",
+      "slug": "2026-12-06-python-default-arg-quiz",
+      "topic": "Sunday Python quiz story: mutable default argument def add(x, items=[]) -> add(1), add(2) returns [1, 2] (B)",
+      "style": "minimal",
+      "structure": "question then answer",
+      "cta": "Reply A or B",
+      "media_id": "18101891543674326",
+      "posted_at_ist": "19:30",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@db27e3c92918d72104a66eb61efc2c95a94bd917/posts/2026-12-06-python-default-arg-quiz/story.jpg"
+      ],
+      "note": "No major news or festival today. Verified output with python3: [1] then [1, 2]. Reveal on Monday."
     }
   ],
   "weekly_notes": [

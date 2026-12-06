@@ -290,6 +290,12 @@
       "data": "Windsor get_data last 7 days (as of Nov 29 19:30 IST)",
       "note": "Best: Git cheat sheet carousel (Nov 26) reach 317, views 384, 1 share. Terminal tricks reel reach 99, 1 save; f-string reel reach 43. Quiz carousel and both news carousels reached only 4-6 people; they went out on days with 2-3 posts, which likely split reach. 0 comments on any post, so CTA keywords are not converting yet.",
       "next_week": "One feed post per day only. Lead with save-worthy cheat-sheet/reference hooks (Git worked best); make reels practical commands/tips. Use simpler comment prompts (one-word answers, A/B) instead of keyword CTAs. Monday quiz: reveal answer to Sunday story (B: [1, 2, 3])."
+    },
+    {
+      "week_ending": "2026-12-06",
+      "data": "Windsor get_data last 7 days (as of Dec 6 19:30 IST)",
+      "note": "Reach was very low across all posts: 3-7 accounts each (views 5-16). Best: SQL quiz carousel (reach 5, views 16, 2 likes) and interview A vs B carousel (views 14). Mentorship reel reach 7, 0 likes. 0 comments, 0 saves, 0 shares on every post, so keyword CTAs still do not convert. Account reach is the bottleneck, not post type.",
+      "next_week": "Keep one feed post per day. Use A/B one-word reply prompts and Reply-to-story quiz. Monday reveals Sunday story answer: B, [1, 2] (mutable default argument). Prefer save-worthy cheat sheets (Git worked best earlier). Lean on hashtags with search demand and put the hook in the first line."
     }
   ]
 }

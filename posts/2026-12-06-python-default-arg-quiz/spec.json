@@ -1,0 +1,12 @@
+{
+  "type": "story",
+  "slug": "2026-12-06-python-default-arg-quiz",
+  "style": "minimal",
+  "scenes": [
+    {
+      "text": "Guess the output",
+      "sub": "Python: def add(x, items=[]): items.append(x); return items\n\nYou call add(1), then add(2). What does the second call return?   A) [2]   B) [1, 2]"
+    }
+  ],
+  "cta": "Reply A or B"
+}

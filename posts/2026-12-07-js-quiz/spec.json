@@ -1,0 +1,59 @@
+{
+  "type": "carousel",
+  "slug": "2026-12-07-js-quiz",
+  "style": "classic",
+  "caption": "JavaScript quiz time! Two outputs that surprise almost every beginner.\n\nSwipe, answer in your head, then check the explanation. Which one did you get wrong?\n\nBonus: yesterday's Python quiz answer was B. The default list is created once and shared between calls, so add(1) then add(2) gives [1, 2].\n\nComment JS and tell us your score (0, 1 or 2). Save this for your next interview.\n\n#javascript #codingquiz #webdevelopment #btechcse #codeaj #learntocode",
+  "slides": [
+    {
+      "kicker": "JavaScript quiz",
+      "title": "Can you guess the output?",
+      "body": "Two tricky questions. No running the code!"
+    },
+    {
+      "kicker": "Question 1",
+      "title": "What does this print?",
+      "code": "const nums = [10, 9, 1];\nnums.sort();\nconsole.log(nums);",
+      "options": [
+        "[1, 9, 10]",
+        "[1, 10, 9]",
+        "[10, 9, 1]"
+      ]
+    },
+    {
+      "kicker": "Answer: B",
+      "title": "[1, 10, 9]",
+      "points": [
+        "sort() compares items as strings",
+        "For numbers use (a, b) => a - b"
+      ]
+    },
+    {
+      "kicker": "Question 2",
+      "title": "What does this print?",
+      "code": "console.log(typeof null);",
+      "options": [
+        "null",
+        "undefined",
+        "object"
+      ]
+    },
+    {
+      "kicker": "Answer: C",
+      "title": "\"object\"",
+      "points": [
+        "A bug from JavaScript's first version",
+        "It was never fixed. Check with x === null"
+      ]
+    },
+    {
+      "kicker": "Your score?",
+      "title": "0, 1 or 2 out of 2?",
+      "body": "Send this to the friend who says JavaScript makes sense."
+    }
+  ],
+  "cta": "Comment JS",
+  "review": {
+    "name": "Ganesh Sawant",
+    "text": "They explained everything clearly."
+  }
+}

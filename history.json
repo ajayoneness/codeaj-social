@@ -282,6 +282,28 @@
         "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@db27e3c92918d72104a66eb61efc2c95a94bd917/posts/2026-12-06-python-default-arg-quiz/story.jpg"
       ],
       "note": "No major news or festival today. Verified output with python3: [1] then [1, 2]. Reveal on Monday."
+    },
+    {
+      "date": "2026-12-07",
+      "day": "Mon",
+      "type": "carousel",
+      "slug": "2026-12-07-js-quiz",
+      "topic": "JavaScript quiz guess the output: [10,9,1].sort() -> [1, 10, 9] (string sort); typeof null -> 'object'",
+      "style": "classic",
+      "structure": "question then answer",
+      "cta": "Comment JS",
+      "media_id": "18108214559634101",
+      "story_media_id": "18420731827085933",
+      "posted_at_ist": "12:30",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@a07c070ca85f8e6fc937e721d0473594694dc42d/posts/2026-12-07-js-quiz/slide_01.jpg",
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@a07c070ca85f8e6fc937e721d0473594694dc42d/posts/2026-12-07-js-quiz/slide_02.jpg",
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@a07c070ca85f8e6fc937e721d0473594694dc42d/posts/2026-12-07-js-quiz/slide_03.jpg",
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@a07c070ca85f8e6fc937e721d0473594694dc42d/posts/2026-12-07-js-quiz/slide_04.jpg",
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@a07c070ca85f8e6fc937e721d0473594694dc42d/posts/2026-12-07-js-quiz/slide_05.jpg",
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@a07c070ca85f8e6fc937e721d0473594694dc42d/posts/2026-12-07-js-quiz/slide_06.jpg"
+      ],
+      "note": "No major news found, no festival. Revealed yesterday's Python quiz answer in caption."
     }
   ],
   "weekly_notes": [

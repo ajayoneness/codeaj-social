@@ -1,0 +1,45 @@
+{
+  "type": "reel",
+  "slug": "2026-12-08-ai-debug-prompt",
+  "style": "poster",
+  "voice": "bf_emma",
+  "cta": "Comment A or B",
+  "caption": "Stop typing \"fix my code\" into AI.\n\nGive it four things instead: the exact error, the smallest code that breaks, what you expected vs what happened, and what you already tried. Then ask it to explain the cause before the fix.\n\nWhich prompt do you usually send? A: \"fix my code\"  B: the full details. Comment A or B, and save this for your next bug.\n\n#codeaj #aitools #debugging #codingtips #btechcse #aiprojects",
+  "scenes": [
+    {
+      "text": "Stop typing \"fix my code\"",
+      "sub": "Ask AI like this instead",
+      "vo": "Stop typing, fix my code, into your A I tool."
+    },
+    {
+      "text": "1. Paste the exact error",
+      "sub": "Full message and line number",
+      "vo": "First, paste the exact error, including the line number."
+    },
+    {
+      "text": "2. Share the smallest failing code",
+      "sub": "Remove passwords and API keys",
+      "vo": "Second, share the smallest piece of code that still fails. Remove any passwords or keys."
+    },
+    {
+      "text": "3. Expected vs what happened",
+      "sub": "One line each",
+      "vo": "Third, say what you expected, and what actually happened."
+    },
+    {
+      "text": "4. Say what you tried",
+      "sub": "So it skips the obvious",
+      "vo": "Fourth, tell it what you have already tried."
+    },
+    {
+      "text": "Ask why before the fix",
+      "sub": "Then run it and test it",
+      "vo": "Then ask for the cause before the fix, so you can explain it yourself."
+    },
+    {
+      "text": "Comment A or B",
+      "sub": "A: fix my code  |  B: all four",
+      "vo": "So which one are you? Comment A or B, and save this for your next bug."
+    }
+  ]
+}

@@ -1,343 +1,357 @@
 {
-  "posts": [
-    {
-      "date": "2026-11-26",
-      "day": "Thu",
-      "type": "carousel",
-      "slug": "2026-11-26-git-cheat-sheet",
-      "topic": "Git cheat sheet: daily loop, branches, restore/revert/amend, stash, log/diff/blame, reflog",
-      "cta": "Comment GIT",
-      "media_id": "17926638444219647",
-      "story_media_id": "18084701591715997",
-      "permalink": "https://www.instagram.com/p/DgMzmEZgk0M/",
-      "posted_at_ist": "15:15 (late; slot 12:30)",
-      "urls": [
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@fdc57ca3fd6bb5163ae975bc7b3c0290d48fac99/posts/2026-11-26-git-cheat-sheet/slide_01.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@fdc57ca3fd6bb5163ae975bc7b3c0290d48fac99/posts/2026-11-26-git-cheat-sheet/slide_02.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@fdc57ca3fd6bb5163ae975bc7b3c0290d48fac99/posts/2026-11-26-git-cheat-sheet/slide_03.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@fdc57ca3fd6bb5163ae975bc7b3c0290d48fac99/posts/2026-11-26-git-cheat-sheet/slide_04.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@fdc57ca3fd6bb5163ae975bc7b3c0290d48fac99/posts/2026-11-26-git-cheat-sheet/slide_05.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@fdc57ca3fd6bb5163ae975bc7b3c0290d48fac99/posts/2026-11-26-git-cheat-sheet/slide_06.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@fdc57ca3fd6bb5163ae975bc7b3c0290d48fac99/posts/2026-11-26-git-cheat-sheet/slide_07.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@fdc57ca3fd6bb5163ae975bc7b3c0290d48fac99/posts/2026-11-26-git-cheat-sheet/slide_08.jpg"
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "day": "Thu",
-      "type": "carousel",
-      "slug": "test-2026-11-26-guess-the-output",
-      "topic": "Quiz guess the output: JS [1,2,3]+[4,5] -> '1,2,34,5'; Python 0.1+0.2==0.3 -> False",
-      "cta": "Comment your score",
-      "media_id": "17944497459381723",
-      "story_media_id": "18109964912195703",
-      "test_run": true,
-      "urls": [
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@594a1b0534cea99f862ce2883bf827ba4572a949/posts/test-2026-11-26-guess-the-output/slide_01.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@594a1b0534cea99f862ce2883bf827ba4572a949/posts/test-2026-11-26-guess-the-output/slide_02.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@594a1b0534cea99f862ce2883bf827ba4572a949/posts/test-2026-11-26-guess-the-output/slide_03.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@594a1b0534cea99f862ce2883bf827ba4572a949/posts/test-2026-11-26-guess-the-output/slide_04.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@594a1b0534cea99f862ce2883bf827ba4572a949/posts/test-2026-11-26-guess-the-output/slide_05.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@594a1b0534cea99f862ce2883bf827ba4572a949/posts/test-2026-11-26-guess-the-output/slide_06.jpg"
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "day": "Thu",
-      "type": "reel",
-      "slug": "test-2026-11-26-terminal-tricks",
-      "topic": "3 terminal tricks: cd -, sudo !!, Ctrl+R history search",
-      "cta": "Comment TERMINAL",
-      "media_id": "17930315262204747",
-      "story_media_id": "18130448368846664",
-      "test_run": true,
-      "urls": [
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@baa8447d394160720039633f10f65f154972952c/posts/test-2026-11-26-terminal-tricks/reel.mp4",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@baa8447d394160720039633f10f65f154972952c/posts/test-2026-11-26-terminal-tricks/cover.jpg"
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "day": "Fri",
-      "type": "carousel",
-      "slug": "test-2026-11-27-1password-breach",
-      "topic": "Breaking news: 1Password security incident via employee GitHub account (source code, CI/CD, some names/emails; vaults not accessed)",
-      "cta": "Comment SECURE",
-      "media_id": "17999118845842257",
-      "story_media_id": "18082083311433905",
-      "permalink": "https://www.instagram.com/p/DgPW02PkdgX/",
-      "test_run": true,
-      "news": true,
-      "source": "https://1password.com/blog/update-on-nov-2026-security-incident",
-      "urls": [
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@58e8228389fe4318aebee4f435d681f5d441b52b/posts/test-2026-11-27-1password-breach/slide_01.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@58e8228389fe4318aebee4f435d681f5d441b52b/posts/test-2026-11-27-1password-breach/slide_02.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@58e8228389fe4318aebee4f435d681f5d441b52b/posts/test-2026-11-27-1password-breach/slide_03.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@58e8228389fe4318aebee4f435d681f5d441b52b/posts/test-2026-11-27-1password-breach/slide_04.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@58e8228389fe4318aebee4f435d681f5d441b52b/posts/test-2026-11-27-1password-breach/slide_05.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@58e8228389fe4318aebee4f435d681f5d441b52b/posts/test-2026-11-27-1password-breach/slide_06.jpg"
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "day": "Fri",
-      "type": "carousel",
-      "slug": "2026-11-27-this-week-in-tech",
-      "topic": "This week in tech: Todoist breach (6% of customers), OpenAI+Cisco Shirudo eBPF shields, Anthropic Messages API Python->Rust (~70% less CPU), Ladybird browser alpha",
-      "style": "editorial",
-      "cta": "Comment TECH",
-      "media_id": "17885000088630550",
-      "story_media_id": "18103409699391078",
-      "news": true,
-      "source": [
-        "https://techcrunch.com/2026/11/25/todoist-confirms-6-of-customers-details-were-stolen-in-data-breach/",
-        "https://www.bleepingcomputer.com/news/security/new-shirudo-tool-uses-ai-to-shield-unpatched-linux-systems-from-exploits/",
-        "https://www.anthropic.com/research/migrating-api-to-rust",
-        "https://ladybird.org/posts/alpha/"
-      ],
-      "urls": [
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@a83a3dc2853f167c6b5f41d0b98df26f59f7be32/posts/2026-11-27-this-week-in-tech/slide_01.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@a83a3dc2853f167c6b5f41d0b98df26f59f7be32/posts/2026-11-27-this-week-in-tech/slide_02.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@a83a3dc2853f167c6b5f41d0b98df26f59f7be32/posts/2026-11-27-this-week-in-tech/slide_03.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@a83a3dc2853f167c6b5f41d0b98df26f59f7be32/posts/2026-11-27-this-week-in-tech/slide_04.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@a83a3dc2853f167c6b5f41d0b98df26f59f7be32/posts/2026-11-27-this-week-in-tech/slide_05.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@a83a3dc2853f167c6b5f41d0b98df26f59f7be32/posts/2026-11-27-this-week-in-tech/slide_06.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@df9f3f8de8e38c4a9bcb63ca5045bb14c776edf0/posts/2026-11-27-this-week-in-tech-story/story.jpg"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "day": "Sat",
-      "type": "reel",
-      "slug": "2026-11-28-python-fstring-debug",
-      "topic": "30-second code tip: Python f-string debugging f\"{score=}\" (name=value, works with expressions, since 3.8)",
-      "style": "terminal",
-      "cta": "Comment PYTHON",
-      "media_id": "17916487788587898",
-      "story_media_id": "17988088992166231",
-      "permalink": "https://www.instagram.com/reel/DgSa10FsJuF/",
-      "posted_at_ist": "19:30",
-      "urls": [
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@61ecdb8b165c8e598ed8490a252016eab1cfc9cf/posts/2026-11-28-python-fstring-debug/reel.mp4",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@61ecdb8b165c8e598ed8490a252016eab1cfc9cf/posts/2026-11-28-python-fstring-debug/cover.jpg"
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "day": "Sun",
-      "type": "story",
-      "slug": "2026-11-29-sunday-quiz-story",
-      "topic": "Sunday Python quiz story: a=[1,2]; b=a; b.append(3); print(a) -> [1, 2, 3] (B). Lists are shared by reference",
-      "style": "pop",
-      "cta": "Reply A or B",
-      "media_id": "18137149408808812",
-      "posted_at_ist": "19:30",
-      "urls": [
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@2abe333168694b187fa6aa992fb97a2d3e606cb3/posts/2026-11-29-sunday-quiz-story/story.jpg"
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "day": "Mon",
-      "type": "carousel",
-      "slug": "2026-11-30-sql-null-quiz",
-      "topic": "SQL quiz guess the output: COUNT(*) vs COUNT(col) vs AVG with NULLs -> 4|2|82.5; WHERE marks != 90 skips NULL rows -> 1",
-      "style": "minimal",
-      "cta": "Comment SQL",
-      "media_id": "18118025066032688",
-      "story_media_id": "17890857093623493",
-      "permalink": "https://www.instagram.com/p/DgW0bSLjrL9/",
-      "urls": [
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@4b49a7c6d48c3d1dcd49a8eae9118b04387c426f/posts/2026-11-30-sql-null-quiz/slide_01.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@4b49a7c6d48c3d1dcd49a8eae9118b04387c426f/posts/2026-11-30-sql-null-quiz/slide_02.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@4b49a7c6d48c3d1dcd49a8eae9118b04387c426f/posts/2026-11-30-sql-null-quiz/slide_03.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@4b49a7c6d48c3d1dcd49a8eae9118b04387c426f/posts/2026-11-30-sql-null-quiz/slide_04.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@4b49a7c6d48c3d1dcd49a8eae9118b04387c426f/posts/2026-11-30-sql-null-quiz/slide_05.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@4b49a7c6d48c3d1dcd49a8eae9118b04387c426f/posts/2026-11-30-sql-null-quiz/slide_06.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@4b49a7c6d48c3d1dcd49a8eae9118b04387c426f/posts/2026-11-30-sql-null-quiz/slide_07.jpg"
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "day": "Tue",
-      "type": "reel",
-      "slug": "2026-12-01-ai-code-viva-mistakes",
-      "topic": "AI for devs: 3 mistakes students make with AI-written project code (copying unread code, never running/breaking it, no answer for 'why?') -> explain it back in your own words",
-      "style": "classic",
-      "structure": "3 mistakes",
-      "cta": "Comment VIVA",
-      "media_id": "17970077304248219",
-      "story_media_id": "17875325394647416",
-      "urls": [
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@c61cc390a91ecb77750b59659149b7d299009c3c/posts/2026-12-01-ai-code-viva-mistakes/reel.mp4",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@c61cc390a91ecb77750b59659149b7d299009c3c/posts/2026-12-01-ai-code-viva-mistakes/cover.jpg"
-      ],
-      "note": "projects.codeaj.com could not be fetched, so project-demo theme skipped"
-    },
-    {
-      "date": "2026-12-02",
-      "day": "Wed",
-      "type": "reel",
-      "slug": "2026-12-02-vscode-shortcuts",
-      "topic": "VS Code trick: 3 shortcuts - F2 rename symbol, Ctrl+D next match multi-edit, Alt+Up/Down move line",
-      "style": "poster",
-      "structure": "numbered list",
-      "cta": "Comment VIVA",
-      "media_id": "18501380665110527",
-      "story_media_id": "18102792113661861",
-      "posted_at_ist": "20:00",
-      "urls": [
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@9b089a1645a5f0f7c8ef87bb00d666eedfa4f2c8/posts/2026-12-02-vscode-shortcuts/reel.mp4",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@9b089a1645a5f0f7c8ef87bb00d666eedfa4f2c8/posts/2026-12-02-vscode-shortcuts/cover.jpg"
-      ],
-      "note": "No major news found (search returned only old results); projects.codeaj.com not fetched"
-    },
-    {
-      "date": "2026-12-03",
-      "day": "Thu",
-      "type": "carousel",
-      "slug": "2026-12-03-interview-a-vs-b",
-      "topic": "Interview A vs B: list/tuple, ==/===, WHERE/HAVING, process/thread, stack/queue",
-      "style": "editorial",
-      "structure": "A vs B comparison",
-      "cta": "Comment VIVA",
-      "media_id": "18115912532177782",
-      "story_media_id": "18001645403831005",
-      "permalink": "https://www.instagram.com/p/Dgei2WZiGPE/",
-      "posted_at_ist": "12:30",
-      "urls": [
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@035d4d73c348623f0b152d6a73b2685af3822f8c/posts/2026-12-03-interview-a-vs-b/slide_01.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@035d4d73c348623f0b152d6a73b2685af3822f8c/posts/2026-12-03-interview-a-vs-b/slide_02.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@035d4d73c348623f0b152d6a73b2685af3822f8c/posts/2026-12-03-interview-a-vs-b/slide_03.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@035d4d73c348623f0b152d6a73b2685af3822f8c/posts/2026-12-03-interview-a-vs-b/slide_04.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@035d4d73c348623f0b152d6a73b2685af3822f8c/posts/2026-12-03-interview-a-vs-b/slide_05.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@035d4d73c348623f0b152d6a73b2685af3822f8c/posts/2026-12-03-interview-a-vs-b/slide_06.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@035d4d73c348623f0b152d6a73b2685af3822f8c/posts/2026-12-03-interview-a-vs-b/slide_07.jpg"
-      ],
-      "note": "No clearly major news; Dec 1-2 items (Amazon Ergo, ty 1.0, Gemini 4 Live) are candidates for Friday, verify first"
-    },
-    {
-      "date": "2026-12-04",
-      "day": "Fri",
-      "type": "carousel",
-      "slug": "2026-12-04-this-week-in-tech",
-      "topic": "This week in tech: ty 1.0, Git 2.98-rc0 history squash, GitHub command palette GA, GitHub OAuth redirect URI fragments from Feb 1 2027, Android fake call detection to India",
-      "style": "terminal",
-      "structure": "one update per slide",
-      "cta": "Comment 2 to 6",
-      "media_id": "18106449488640899",
-      "story_media_id": "18027618902712630",
-      "permalink": "https://www.instagram.com/p/Dgh3r5LjIAB/",
-      "posted_at_ist": "19:30",
-      "news": true,
-      "source": [
-        "https://astral.sh/blog/ty-1.0",
-        "https://github.com/git/git/blob/master/Documentation/RelNotes/2.98.0.adoc",
-        "https://www.phoronix.com/news/Git-2.98-rc0",
-        "https://blog.github.com/changelog/feed/",
-        "https://blog.google/security/new-android-security-features-dec-2026/"
-      ],
-      "urls": [
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@03fb9877310cea0c05203d7743b523629c964f70/posts/2026-12-04-this-week-in-tech/slide_01.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@03fb9877310cea0c05203d7743b523629c964f70/posts/2026-12-04-this-week-in-tech/slide_02.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@03fb9877310cea0c05203d7743b523629c964f70/posts/2026-12-04-this-week-in-tech/slide_03.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@03fb9877310cea0c05203d7743b523629c964f70/posts/2026-12-04-this-week-in-tech/slide_04.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@03fb9877310cea0c05203d7743b523629c964f70/posts/2026-12-04-this-week-in-tech/slide_05.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@03fb9877310cea0c05203d7743b523629c964f70/posts/2026-12-04-this-week-in-tech/slide_06.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@03fb9877310cea0c05203d7743b523629c964f70/posts/2026-12-04-this-week-in-tech/slide_07.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@4b7103417a2a9861e21004a446be132483dda818/posts/2026-12-04-this-week-in-tech-story/story.jpg"
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat",
-      "type": "reel",
-      "slug": "2026-12-05-inside-a-mentorship-session",
-      "topic": "Behind the scenes / trust: inside a mentorship session - project setup, line-by-line walkthrough, viva prep; Google 5.0 (48 reviews)",
-      "style": "pop",
-      "structure": "step-by-step list",
-      "cta": "Comment 1, 2 or 3",
-      "media_id": "18202635559386537",
-      "story_media_id": "18040683287849175",
-      "permalink": "https://www.instagram.com/reel/DgkcaHWgoHM/",
-      "posted_at_ist": "19:30",
-      "urls": [
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@20084255149c2c3a9ec2d85f7604917b1a75711c/posts/2026-12-05-inside-a-mentorship-session/reel.mp4",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@20084255149c2c3a9ec2d85f7604917b1a75711c/posts/2026-12-05-inside-a-mentorship-session/cover.jpg"
-      ],
-      "note": "No clearly major news. Windsor reports a TRIAL plan."
-    },
-    {
-      "date": "2026-12-06",
-      "day": "Sun",
-      "type": "story",
-      "slug": "2026-12-06-python-default-arg-quiz",
-      "topic": "Sunday Python quiz story: mutable default argument def add(x, items=[]) -> add(1), add(2) returns [1, 2] (B)",
-      "style": "minimal",
-      "structure": "question then answer",
-      "cta": "Reply A or B",
-      "media_id": "18101891543674326",
-      "posted_at_ist": "19:30",
-      "urls": [
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@db27e3c92918d72104a66eb61efc2c95a94bd917/posts/2026-12-06-python-default-arg-quiz/story.jpg"
-      ],
-      "note": "No major news or festival today. Verified output with python3: [1] then [1, 2]. Reveal on Monday."
-    },
-    {
-      "date": "2026-12-07",
-      "day": "Mon",
-      "type": "carousel",
-      "slug": "2026-12-07-js-quiz",
-      "topic": "JavaScript quiz guess the output: [10,9,1].sort() -> [1, 10, 9] (string sort); typeof null -> 'object'",
-      "style": "classic",
-      "structure": "question then answer",
-      "cta": "Comment JS",
-      "media_id": "18108214559634101",
-      "story_media_id": "18420731827085933",
-      "posted_at_ist": "12:30",
-      "urls": [
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@a07c070ca85f8e6fc937e721d0473594694dc42d/posts/2026-12-07-js-quiz/slide_01.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@a07c070ca85f8e6fc937e721d0473594694dc42d/posts/2026-12-07-js-quiz/slide_02.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@a07c070ca85f8e6fc937e721d0473594694dc42d/posts/2026-12-07-js-quiz/slide_03.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@a07c070ca85f8e6fc937e721d0473594694dc42d/posts/2026-12-07-js-quiz/slide_04.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@a07c070ca85f8e6fc937e721d0473594694dc42d/posts/2026-12-07-js-quiz/slide_05.jpg",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@a07c070ca85f8e6fc937e721d0473594694dc42d/posts/2026-12-07-js-quiz/slide_06.jpg"
-      ],
-      "note": "No major news found, no festival. Revealed yesterday's Python quiz answer in caption.",
-      "permalink": "https://www.instagram.com/p/Dgo161-jAY5/"
-    },
-    {
-      "date": "2026-12-08",
-      "day": "Tue",
-      "type": "reel",
-      "slug": "2026-12-08-ai-debug-prompt",
-      "topic": "AI for devs: how to ask AI to debug - exact error, smallest failing code, expected vs actual, what you tried; ask for the cause first",
-      "style": "poster",
-      "structure": "before vs after / checklist",
-      "cta": "Comment A or B",
-      "media_id": "18118638038463961",
-      "story_media_id": "18290701306289787",
-      "posted_at_ist": "20:00",
-      "urls": [
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@08d2de09970939a149dfbc86d867de56e7713f26/posts/2026-12-08-ai-debug-prompt/reel.mp4",
-        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@08d2de09970939a149dfbc86d867de56e7713f26/posts/2026-12-08-ai-debug-prompt/cover.jpg"
-      ],
-      "note": "No festival. Project-demo and news angles skipped: web fetch permission for projects.codeaj.com and the GitHub Copilot Fusion post was not answered.",
-      "permalink": "https://www.instagram.com/reel/DgsOLiyKxnc/"
-    }
-  ],
-  "weekly_notes": [
-    {
-      "week_ending": "2026-11-29",
-      "data": "Windsor get_data last 7 days (as of Nov 29 19:30 IST)",
-      "note": "Best: Git cheat sheet carousel (Nov 26) reach 317, views 384, 1 share. Terminal tricks reel reach 99, 1 save; f-string reel reach 43. Quiz carousel and both news carousels reached only 4-6 people; they went out on days with 2-3 posts, which likely split reach. 0 comments on any post, so CTA keywords are not converting yet.",
-      "next_week": "One feed post per day only. Lead with save-worthy cheat-sheet/reference hooks (Git worked best); make reels practical commands/tips. Use simpler comment prompts (one-word answers, A/B) instead of keyword CTAs. Monday quiz: reveal answer to Sunday story (B: [1, 2, 3])."
-    },
-    {
-      "week_ending": "2026-12-06",
-      "data": "Windsor get_data last 7 days (as of Dec 6 19:30 IST)",
-      "note": "Reach was very low across all posts: 3-7 accounts each (views 5-16). Best: SQL quiz carousel (reach 5, views 16, 2 likes) and interview A vs B carousel (views 14). Mentorship reel reach 7, 0 likes. 0 comments, 0 saves, 0 shares on every post, so keyword CTAs still do not convert. Account reach is the bottleneck, not post type.",
-      "next_week": "Keep one feed post per day. Use A/B one-word reply prompts and Reply-to-story quiz. Monday reveals Sunday story answer: B, [1, 2] (mutable default argument). Prefer save-worthy cheat sheets (Git worked best earlier). Lean on hashtags with search demand and put the hook in the first line."
-    }
-  ]
+ "posts": [
+  {
+   "date": "2026-11-26",
+   "day": "Thu",
+   "type": "carousel",
+   "slug": "2026-11-26-git-cheat-sheet",
+   "topic": "Git cheat sheet: daily loop, branches, restore/revert/amend, stash, log/diff/blame, reflog",
+   "cta": "Comment GIT",
+   "media_id": "17926638444219647",
+   "story_media_id": "18084701591715997",
+   "permalink": "https://www.instagram.com/p/DgMzmEZgk0M/",
+   "posted_at_ist": "15:15 (late; slot 12:30)",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@fdc57ca3fd6bb5163ae975bc7b3c0290d48fac99/posts/2026-11-26-git-cheat-sheet/slide_01.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@fdc57ca3fd6bb5163ae975bc7b3c0290d48fac99/posts/2026-11-26-git-cheat-sheet/slide_02.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@fdc57ca3fd6bb5163ae975bc7b3c0290d48fac99/posts/2026-11-26-git-cheat-sheet/slide_03.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@fdc57ca3fd6bb5163ae975bc7b3c0290d48fac99/posts/2026-11-26-git-cheat-sheet/slide_04.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@fdc57ca3fd6bb5163ae975bc7b3c0290d48fac99/posts/2026-11-26-git-cheat-sheet/slide_05.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@fdc57ca3fd6bb5163ae975bc7b3c0290d48fac99/posts/2026-11-26-git-cheat-sheet/slide_06.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@fdc57ca3fd6bb5163ae975bc7b3c0290d48fac99/posts/2026-11-26-git-cheat-sheet/slide_07.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@fdc57ca3fd6bb5163ae975bc7b3c0290d48fac99/posts/2026-11-26-git-cheat-sheet/slide_08.jpg"
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "day": "Thu",
+   "type": "carousel",
+   "slug": "test-2026-11-26-guess-the-output",
+   "topic": "Quiz guess the output: JS [1,2,3]+[4,5] -> '1,2,34,5'; Python 0.1+0.2==0.3 -> False",
+   "cta": "Comment your score",
+   "media_id": "17944497459381723",
+   "story_media_id": "18109964912195703",
+   "test_run": true,
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@594a1b0534cea99f862ce2883bf827ba4572a949/posts/test-2026-11-26-guess-the-output/slide_01.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@594a1b0534cea99f862ce2883bf827ba4572a949/posts/test-2026-11-26-guess-the-output/slide_02.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@594a1b0534cea99f862ce2883bf827ba4572a949/posts/test-2026-11-26-guess-the-output/slide_03.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@594a1b0534cea99f862ce2883bf827ba4572a949/posts/test-2026-11-26-guess-the-output/slide_04.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@594a1b0534cea99f862ce2883bf827ba4572a949/posts/test-2026-11-26-guess-the-output/slide_05.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@594a1b0534cea99f862ce2883bf827ba4572a949/posts/test-2026-11-26-guess-the-output/slide_06.jpg"
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "day": "Thu",
+   "type": "reel",
+   "slug": "test-2026-11-26-terminal-tricks",
+   "topic": "3 terminal tricks: cd -, sudo !!, Ctrl+R history search",
+   "cta": "Comment TERMINAL",
+   "media_id": "17930315262204747",
+   "story_media_id": "18130448368846664",
+   "test_run": true,
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@baa8447d394160720039633f10f65f154972952c/posts/test-2026-11-26-terminal-tricks/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@baa8447d394160720039633f10f65f154972952c/posts/test-2026-11-26-terminal-tricks/cover.jpg"
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "day": "Fri",
+   "type": "carousel",
+   "slug": "test-2026-11-27-1password-breach",
+   "topic": "Breaking news: 1Password security incident via employee GitHub account (source code, CI/CD, some names/emails; vaults not accessed)",
+   "cta": "Comment SECURE",
+   "media_id": "17999118845842257",
+   "story_media_id": "18082083311433905",
+   "permalink": "https://www.instagram.com/p/DgPW02PkdgX/",
+   "test_run": true,
+   "news": true,
+   "source": "https://1password.com/blog/update-on-nov-2026-security-incident",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@58e8228389fe4318aebee4f435d681f5d441b52b/posts/test-2026-11-27-1password-breach/slide_01.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@58e8228389fe4318aebee4f435d681f5d441b52b/posts/test-2026-11-27-1password-breach/slide_02.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@58e8228389fe4318aebee4f435d681f5d441b52b/posts/test-2026-11-27-1password-breach/slide_03.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@58e8228389fe4318aebee4f435d681f5d441b52b/posts/test-2026-11-27-1password-breach/slide_04.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@58e8228389fe4318aebee4f435d681f5d441b52b/posts/test-2026-11-27-1password-breach/slide_05.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@58e8228389fe4318aebee4f435d681f5d441b52b/posts/test-2026-11-27-1password-breach/slide_06.jpg"
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "day": "Fri",
+   "type": "carousel",
+   "slug": "2026-11-27-this-week-in-tech",
+   "topic": "This week in tech: Todoist breach (6% of customers), OpenAI+Cisco Shirudo eBPF shields, Anthropic Messages API Python->Rust (~70% less CPU), Ladybird browser alpha",
+   "style": "editorial",
+   "cta": "Comment TECH",
+   "media_id": "17885000088630550",
+   "story_media_id": "18103409699391078",
+   "news": true,
+   "source": [
+    "https://techcrunch.com/2026/11/25/todoist-confirms-6-of-customers-details-were-stolen-in-data-breach/",
+    "https://www.bleepingcomputer.com/news/security/new-shirudo-tool-uses-ai-to-shield-unpatched-linux-systems-from-exploits/",
+    "https://www.anthropic.com/research/migrating-api-to-rust",
+    "https://ladybird.org/posts/alpha/"
+   ],
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@a83a3dc2853f167c6b5f41d0b98df26f59f7be32/posts/2026-11-27-this-week-in-tech/slide_01.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@a83a3dc2853f167c6b5f41d0b98df26f59f7be32/posts/2026-11-27-this-week-in-tech/slide_02.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@a83a3dc2853f167c6b5f41d0b98df26f59f7be32/posts/2026-11-27-this-week-in-tech/slide_03.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@a83a3dc2853f167c6b5f41d0b98df26f59f7be32/posts/2026-11-27-this-week-in-tech/slide_04.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@a83a3dc2853f167c6b5f41d0b98df26f59f7be32/posts/2026-11-27-this-week-in-tech/slide_05.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@a83a3dc2853f167c6b5f41d0b98df26f59f7be32/posts/2026-11-27-this-week-in-tech/slide_06.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@df9f3f8de8e38c4a9bcb63ca5045bb14c776edf0/posts/2026-11-27-this-week-in-tech-story/story.jpg"
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "day": "Sat",
+   "type": "reel",
+   "slug": "2026-11-28-python-fstring-debug",
+   "topic": "30-second code tip: Python f-string debugging f\"{score=}\" (name=value, works with expressions, since 3.8)",
+   "style": "terminal",
+   "cta": "Comment PYTHON",
+   "media_id": "17916487788587898",
+   "story_media_id": "17988088992166231",
+   "permalink": "https://www.instagram.com/reel/DgSa10FsJuF/",
+   "posted_at_ist": "19:30",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@61ecdb8b165c8e598ed8490a252016eab1cfc9cf/posts/2026-11-28-python-fstring-debug/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@61ecdb8b165c8e598ed8490a252016eab1cfc9cf/posts/2026-11-28-python-fstring-debug/cover.jpg"
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "day": "Sun",
+   "type": "story",
+   "slug": "2026-11-29-sunday-quiz-story",
+   "topic": "Sunday Python quiz story: a=[1,2]; b=a; b.append(3); print(a) -> [1, 2, 3] (B). Lists are shared by reference",
+   "style": "pop",
+   "cta": "Reply A or B",
+   "media_id": "18137149408808812",
+   "posted_at_ist": "19:30",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@2abe333168694b187fa6aa992fb97a2d3e606cb3/posts/2026-11-29-sunday-quiz-story/story.jpg"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "day": "Mon",
+   "type": "carousel",
+   "slug": "2026-11-30-sql-null-quiz",
+   "topic": "SQL quiz guess the output: COUNT(*) vs COUNT(col) vs AVG with NULLs -> 4|2|82.5; WHERE marks != 90 skips NULL rows -> 1",
+   "style": "minimal",
+   "cta": "Comment SQL",
+   "media_id": "18118025066032688",
+   "story_media_id": "17890857093623493",
+   "permalink": "https://www.instagram.com/p/DgW0bSLjrL9/",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@4b49a7c6d48c3d1dcd49a8eae9118b04387c426f/posts/2026-11-30-sql-null-quiz/slide_01.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@4b49a7c6d48c3d1dcd49a8eae9118b04387c426f/posts/2026-11-30-sql-null-quiz/slide_02.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@4b49a7c6d48c3d1dcd49a8eae9118b04387c426f/posts/2026-11-30-sql-null-quiz/slide_03.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@4b49a7c6d48c3d1dcd49a8eae9118b04387c426f/posts/2026-11-30-sql-null-quiz/slide_04.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@4b49a7c6d48c3d1dcd49a8eae9118b04387c426f/posts/2026-11-30-sql-null-quiz/slide_05.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@4b49a7c6d48c3d1dcd49a8eae9118b04387c426f/posts/2026-11-30-sql-null-quiz/slide_06.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@4b49a7c6d48c3d1dcd49a8eae9118b04387c426f/posts/2026-11-30-sql-null-quiz/slide_07.jpg"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "day": "Tue",
+   "type": "reel",
+   "slug": "2026-12-01-ai-code-viva-mistakes",
+   "topic": "AI for devs: 3 mistakes students make with AI-written project code (copying unread code, never running/breaking it, no answer for 'why?') -> explain it back in your own words",
+   "style": "classic",
+   "structure": "3 mistakes",
+   "cta": "Comment VIVA",
+   "media_id": "17970077304248219",
+   "story_media_id": "17875325394647416",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@c61cc390a91ecb77750b59659149b7d299009c3c/posts/2026-12-01-ai-code-viva-mistakes/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@c61cc390a91ecb77750b59659149b7d299009c3c/posts/2026-12-01-ai-code-viva-mistakes/cover.jpg"
+   ],
+   "note": "projects.codeaj.com could not be fetched, so project-demo theme skipped"
+  },
+  {
+   "date": "2026-12-02",
+   "day": "Wed",
+   "type": "reel",
+   "slug": "2026-12-02-vscode-shortcuts",
+   "topic": "VS Code trick: 3 shortcuts - F2 rename symbol, Ctrl+D next match multi-edit, Alt+Up/Down move line",
+   "style": "poster",
+   "structure": "numbered list",
+   "cta": "Comment VIVA",
+   "media_id": "18501380665110527",
+   "story_media_id": "18102792113661861",
+   "posted_at_ist": "20:00",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@9b089a1645a5f0f7c8ef87bb00d666eedfa4f2c8/posts/2026-12-02-vscode-shortcuts/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@9b089a1645a5f0f7c8ef87bb00d666eedfa4f2c8/posts/2026-12-02-vscode-shortcuts/cover.jpg"
+   ],
+   "note": "No major news found (search returned only old results); projects.codeaj.com not fetched"
+  },
+  {
+   "date": "2026-12-03",
+   "day": "Thu",
+   "type": "carousel",
+   "slug": "2026-12-03-interview-a-vs-b",
+   "topic": "Interview A vs B: list/tuple, ==/===, WHERE/HAVING, process/thread, stack/queue",
+   "style": "editorial",
+   "structure": "A vs B comparison",
+   "cta": "Comment VIVA",
+   "media_id": "18115912532177782",
+   "story_media_id": "18001645403831005",
+   "permalink": "https://www.instagram.com/p/Dgei2WZiGPE/",
+   "posted_at_ist": "12:30",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@035d4d73c348623f0b152d6a73b2685af3822f8c/posts/2026-12-03-interview-a-vs-b/slide_01.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@035d4d73c348623f0b152d6a73b2685af3822f8c/posts/2026-12-03-interview-a-vs-b/slide_02.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@035d4d73c348623f0b152d6a73b2685af3822f8c/posts/2026-12-03-interview-a-vs-b/slide_03.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@035d4d73c348623f0b152d6a73b2685af3822f8c/posts/2026-12-03-interview-a-vs-b/slide_04.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@035d4d73c348623f0b152d6a73b2685af3822f8c/posts/2026-12-03-interview-a-vs-b/slide_05.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@035d4d73c348623f0b152d6a73b2685af3822f8c/posts/2026-12-03-interview-a-vs-b/slide_06.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@035d4d73c348623f0b152d6a73b2685af3822f8c/posts/2026-12-03-interview-a-vs-b/slide_07.jpg"
+   ],
+   "note": "No clearly major news; Dec 1-2 items (Amazon Ergo, ty 1.0, Gemini 4 Live) are candidates for Friday, verify first"
+  },
+  {
+   "date": "2026-12-04",
+   "day": "Fri",
+   "type": "carousel",
+   "slug": "2026-12-04-this-week-in-tech",
+   "topic": "This week in tech: ty 1.0, Git 2.98-rc0 history squash, GitHub command palette GA, GitHub OAuth redirect URI fragments from Feb 1 2027, Android fake call detection to India",
+   "style": "terminal",
+   "structure": "one update per slide",
+   "cta": "Comment 2 to 6",
+   "media_id": "18106449488640899",
+   "story_media_id": "18027618902712630",
+   "permalink": "https://www.instagram.com/p/Dgh3r5LjIAB/",
+   "posted_at_ist": "19:30",
+   "news": true,
+   "source": [
+    "https://astral.sh/blog/ty-1.0",
+    "https://github.com/git/git/blob/master/Documentation/RelNotes/2.98.0.adoc",
+    "https://www.phoronix.com/news/Git-2.98-rc0",
+    "https://blog.github.com/changelog/feed/",
+    "https://blog.google/security/new-android-security-features-dec-2026/"
+   ],
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@03fb9877310cea0c05203d7743b523629c964f70/posts/2026-12-04-this-week-in-tech/slide_01.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@03fb9877310cea0c05203d7743b523629c964f70/posts/2026-12-04-this-week-in-tech/slide_02.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@03fb9877310cea0c05203d7743b523629c964f70/posts/2026-12-04-this-week-in-tech/slide_03.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@03fb9877310cea0c05203d7743b523629c964f70/posts/2026-12-04-this-week-in-tech/slide_04.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@03fb9877310cea0c05203d7743b523629c964f70/posts/2026-12-04-this-week-in-tech/slide_05.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@03fb9877310cea0c05203d7743b523629c964f70/posts/2026-12-04-this-week-in-tech/slide_06.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@03fb9877310cea0c05203d7743b523629c964f70/posts/2026-12-04-this-week-in-tech/slide_07.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@4b7103417a2a9861e21004a446be132483dda818/posts/2026-12-04-this-week-in-tech-story/story.jpg"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "day": "Sat",
+   "type": "reel",
+   "slug": "2026-12-05-inside-a-mentorship-session",
+   "topic": "Behind the scenes / trust: inside a mentorship session - project setup, line-by-line walkthrough, viva prep; Google 5.0 (48 reviews)",
+   "style": "pop",
+   "structure": "step-by-step list",
+   "cta": "Comment 1, 2 or 3",
+   "media_id": "18202635559386537",
+   "story_media_id": "18040683287849175",
+   "permalink": "https://www.instagram.com/reel/DgkcaHWgoHM/",
+   "posted_at_ist": "19:30",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@20084255149c2c3a9ec2d85f7604917b1a75711c/posts/2026-12-05-inside-a-mentorship-session/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@20084255149c2c3a9ec2d85f7604917b1a75711c/posts/2026-12-05-inside-a-mentorship-session/cover.jpg"
+   ],
+   "note": "No clearly major news. Windsor reports a TRIAL plan."
+  },
+  {
+   "date": "2026-12-06",
+   "day": "Sun",
+   "type": "story",
+   "slug": "2026-12-06-python-default-arg-quiz",
+   "topic": "Sunday Python quiz story: mutable default argument def add(x, items=[]) -> add(1), add(2) returns [1, 2] (B)",
+   "style": "minimal",
+   "structure": "question then answer",
+   "cta": "Reply A or B",
+   "media_id": "18101891543674326",
+   "posted_at_ist": "19:30",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@db27e3c92918d72104a66eb61efc2c95a94bd917/posts/2026-12-06-python-default-arg-quiz/story.jpg"
+   ],
+   "note": "No major news or festival today. Verified output with python3: [1] then [1, 2]. Reveal on Monday."
+  },
+  {
+   "date": "2026-12-07",
+   "day": "Mon",
+   "type": "carousel",
+   "slug": "2026-12-07-js-quiz",
+   "topic": "JavaScript quiz guess the output: [10,9,1].sort() -> [1, 10, 9] (string sort); typeof null -> 'object'",
+   "style": "classic",
+   "structure": "question then answer",
+   "cta": "Comment JS",
+   "media_id": "18108214559634101",
+   "story_media_id": "18420731827085933",
+   "posted_at_ist": "12:30",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@a07c070ca85f8e6fc937e721d0473594694dc42d/posts/2026-12-07-js-quiz/slide_01.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@a07c070ca85f8e6fc937e721d0473594694dc42d/posts/2026-12-07-js-quiz/slide_02.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@a07c070ca85f8e6fc937e721d0473594694dc42d/posts/2026-12-07-js-quiz/slide_03.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@a07c070ca85f8e6fc937e721d0473594694dc42d/posts/2026-12-07-js-quiz/slide_04.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@a07c070ca85f8e6fc937e721d0473594694dc42d/posts/2026-12-07-js-quiz/slide_05.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@a07c070ca85f8e6fc937e721d0473594694dc42d/posts/2026-12-07-js-quiz/slide_06.jpg"
+   ],
+   "note": "No major news found, no festival. Revealed yesterday's Python quiz answer in caption.",
+   "permalink": "https://www.instagram.com/p/Dgo161-jAY5/"
+  },
+  {
+   "date": "2026-12-08",
+   "day": "Tue",
+   "type": "reel",
+   "slug": "2026-12-08-ai-debug-prompt",
+   "topic": "AI for devs: how to ask AI to debug - exact error, smallest failing code, expected vs actual, what you tried; ask for the cause first",
+   "style": "poster",
+   "structure": "before vs after / checklist",
+   "cta": "Comment A or B",
+   "media_id": "18118638038463961",
+   "story_media_id": "18290701306289787",
+   "posted_at_ist": "20:00",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@08d2de09970939a149dfbc86d867de56e7713f26/posts/2026-12-08-ai-debug-prompt/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@08d2de09970939a149dfbc86d867de56e7713f26/posts/2026-12-08-ai-debug-prompt/cover.jpg"
+   ],
+   "note": "No festival. Project-demo and news angles skipped: web fetch permission for projects.codeaj.com and the GitHub Copilot Fusion post was not answered.",
+   "permalink": "https://www.instagram.com/reel/DgsOLiyKxnc/"
+  },
+  {
+   "date": "2026-12-09",
+   "day": "Wed",
+   "type": "reel",
+   "slug": "2026-12-09-git-stash",
+   "topic": "1 Git command that saves you: git stash / git stash pop / git stash -u",
+   "style": "editorial",
+   "cta": "Comment STASH",
+   "media_id": "18117705926593251",
+   "story_media_id": "18134541727895460",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@abff2f435b08ff5b4d91713a0cd493fd16c90371/posts/2026-12-09-git-stash/reel.mp4"
+   ]
+  }
+ ],
+ "weekly_notes": [
+  {
+   "week_ending": "2026-11-29",
+   "data": "Windsor get_data last 7 days (as of Nov 29 19:30 IST)",
+   "note": "Best: Git cheat sheet carousel (Nov 26) reach 317, views 384, 1 share. Terminal tricks reel reach 99, 1 save; f-string reel reach 43. Quiz carousel and both news carousels reached only 4-6 people; they went out on days with 2-3 posts, which likely split reach. 0 comments on any post, so CTA keywords are not converting yet.",
+   "next_week": "One feed post per day only. Lead with save-worthy cheat-sheet/reference hooks (Git worked best); make reels practical commands/tips. Use simpler comment prompts (one-word answers, A/B) instead of keyword CTAs. Monday quiz: reveal answer to Sunday story (B: [1, 2, 3])."
+  },
+  {
+   "week_ending": "2026-12-06",
+   "data": "Windsor get_data last 7 days (as of Dec 6 19:30 IST)",
+   "note": "Reach was very low across all posts: 3-7 accounts each (views 5-16). Best: SQL quiz carousel (reach 5, views 16, 2 likes) and interview A vs B carousel (views 14). Mentorship reel reach 7, 0 likes. 0 comments, 0 saves, 0 shares on every post, so keyword CTAs still do not convert. Account reach is the bottleneck, not post type.",
+   "next_week": "Keep one feed post per day. Use A/B one-word reply prompts and Reply-to-story quiz. Monday reveals Sunday story answer: B, [1, 2] (mutable default argument). Prefer save-worthy cheat sheets (Git worked best earlier). Lean on hashtags with search demand and put the hook in the first line."
+  }
+ ]
 }

@@ -1,0 +1,40 @@
+{
+  "type": "reel",
+  "slug": "2026-12-09-git-stash",
+  "style": "editorial",
+  "voice": "bf_emma",
+  "cta": "Comment STASH",
+  "caption": "Half-finished code and a bug to fix right now? One Git command saves you.\n\ngit stash puts your uncommitted changes on a shelf and gives you a clean branch. Fix the bug, then run git stash pop and your work is back. Add -u to include new untracked files too.\n\nHave you ever lost work while switching branches? Reply YES or NO.\n\nComment STASH and I will send you the full Git cheat sheet.\n\n#git #github #learncoding #btechcse #codeaj #developerlife",
+  "scenes": [
+    {
+      "text": "Need to switch branches. Code half done.",
+      "sub": "Git says: commit or stash",
+      "vo": "Your code is half done, and you need to switch branches right now. Git refuses. Here is the one command that saves you."
+    },
+    {
+      "text": "git stash",
+      "sub": "Shelves your uncommitted changes",
+      "vo": "Type git stash. Your changes go on a shelf, and your branch is clean again."
+    },
+    {
+      "text": "Fix the bug. Switch back.",
+      "sub": "Your work is safe on the stack",
+      "vo": "Now switch branches, fix the urgent bug, and come back."
+    },
+    {
+      "text": "git stash pop",
+      "sub": "Brings your changes back",
+      "vo": "Then run git stash pop, and your half done work is right where you left it."
+    },
+    {
+      "text": "New files? Add -u",
+      "sub": "git stash -u includes untracked files",
+      "vo": "New files are not included by default. Add dash u to stash those too."
+    },
+    {
+      "text": "Save this. Used stash before?",
+      "sub": "Comment STASH for the Git cheat sheet",
+      "vo": "Save this for your next merge panic. Comment stash, and I will send you the cheat sheet."
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "type": "carousel",
+  "slug": "2026-12-10-tech-stack-pick",
+  "style": "terminal",
+  "caption": "Which tech stack should you pick? Start with what you are building, not with what is trending.\n\nSwipe for website, backend, database and mobile choices, then save this for your next project.\n\nQuick one: for your next backend, A) Python or B) JavaScript? Comment A or B 👇\n\n#codeaj #webdevelopment #programming #btechcse #codingstudents #techstack",
+  "slides": [
+    {
+      "kicker": "Tech stack",
+      "title": "Which stack should you pick?",
+      "body": "Choose by what you are building."
+    },
+    {
+      "kicker": "Website",
+      "title": "HTML/CSS/JS or React?",
+      "points": [
+        "Portfolio or simple page: plain HTML/CSS/JS",
+        "Many reusable, changing screens: React"
+      ]
+    },
+    {
+      "kicker": "Backend",
+      "title": "Python or JavaScript?",
+      "points": [
+        "AI/ML features: Python with FastAPI",
+        "Same language as frontend: Node + Express"
+      ]
+    },
+    {
+      "kicker": "Python web",
+      "title": "FastAPI or Django?",
+      "points": [
+        "Mainly building APIs: FastAPI",
+        "Need login and admin built in: Django"
+      ]
+    },
+    {
+      "kicker": "Database",
+      "title": "SQL or MongoDB?",
+      "points": [
+        "Linked data like orders and users: SQL",
+        "Flexible, document-shaped data: MongoDB"
+      ]
+    },
+    {
+      "kicker": "Mobile app",
+      "title": "Flutter or React Native?",
+      "points": [
+        "Happy to learn Dart: Flutter",
+        "Already know JavaScript: React Native"
+      ]
+    },
+    {
+      "kicker": "Your turn",
+      "title": "Comment A or B",
+      "body": "Next backend: A) Python  B) JavaScript"
+    }
+  ],
+  "cta": "Comment A or B",
+  "review": {
+    "name": "Ganesh Sawant",
+    "text": "The team was very professional, supportive, and helpful throughout the entire project. They explained everything clearly."
+  }
+}

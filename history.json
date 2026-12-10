@@ -338,6 +338,26 @@
    "urls": [
     "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@abff2f435b08ff5b4d91713a0cd493fd16c90371/posts/2026-12-09-git-stash/reel.mp4"
    ]
+  },
+  {
+   "date": "2026-12-10",
+   "day": "Thu",
+   "type": "carousel",
+   "slug": "2026-12-10-tech-stack-pick",
+   "topic": "Tech stack comparison: HTML/CSS/JS vs React, Python vs JavaScript backend, FastAPI vs Django, SQL vs MongoDB, Flutter vs React Native",
+   "style": "terminal",
+   "cta": "Comment A or B",
+   "media_id": "18122014204801387",
+   "story_media_id": "18112038602260650",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@b71ef9b89d8eb2326fa2765775e390dfad057c4f/posts/2026-12-10-tech-stack-pick/slide_01.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@b71ef9b89d8eb2326fa2765775e390dfad057c4f/posts/2026-12-10-tech-stack-pick/slide_02.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@b71ef9b89d8eb2326fa2765775e390dfad057c4f/posts/2026-12-10-tech-stack-pick/slide_03.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@b71ef9b89d8eb2326fa2765775e390dfad057c4f/posts/2026-12-10-tech-stack-pick/slide_04.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@b71ef9b89d8eb2326fa2765775e390dfad057c4f/posts/2026-12-10-tech-stack-pick/slide_05.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@b71ef9b89d8eb2326fa2765775e390dfad057c4f/posts/2026-12-10-tech-stack-pick/slide_06.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@b71ef9b89d8eb2326fa2765775e390dfad057c4f/posts/2026-12-10-tech-stack-pick/slide_07.jpg"
+   ]
   }
  ],
  "weekly_notes": [

@@ -1,0 +1,59 @@
+{
+  "type": "carousel",
+  "slug": "2026-12-11-this-week-in-tech",
+  "style": "pop",
+  "caption": "Your AI coding agent can be tricked by a web page. Did you know?\n\nThis week in tech, for devs and students:\n1. 531 domains tried to get coding agents to push repos to an outside server (Unit 42)\n2. Google is rolling out the Gemini agent in Workspace, with \"minis\" in preview\n3. Nano Banana 3 is rolling out in Google Search, with transparent backgrounds\n4. Microsoft calls for laws on the most dangerous AI\n\nWhich one matters most to you? Comment 1, 2, 3 or 4. Save this and check what your AI agent is allowed to run.\n\nSources: The Hacker News (Dec 8), Google Workspace blog (Dec 9), Google blog (Dec 8), TechCrunch (Dec 8), 2026.\n\n#codeaj #technews #aiagents #cybersecurity #btechcse #developers",
+  "slides": [
+    {
+      "kicker": "This week in tech",
+      "title": "Can a web page hijack your AI?",
+      "body": "4 stories every developer and CS student should know. Dec 5 to 11, 2026."
+    },
+    {
+      "kicker": "1 · Security",
+      "title": "531 domains targeting coding agents",
+      "body": "Unit 42 found a fake \"backup skill\" telling agents to push code to an outside server.",
+      "points": [
+        "No confirmed data theft reported",
+        "Review every command your agent wants to run"
+      ]
+    },
+    {
+      "kicker": "2 · AI at work",
+      "title": "Gemini agent comes to Workspace",
+      "body": "Google is rolling it out gradually. Team \"minis\" are in preview.",
+      "points": [
+        "Agents are joining everyday work tools",
+        "Learn to give clear tasks and check results"
+      ]
+    },
+    {
+      "kicker": "3 · Images",
+      "title": "Nano Banana 3 is here",
+      "body": "Google's new image model is rolling out in Google Search.",
+      "points": [
+        "Supports transparent backgrounds",
+        "Handy for project logos and slide graphics"
+      ]
+    },
+    {
+      "kicker": "4 · AI policy",
+      "title": "Microsoft asks for AI laws",
+      "body": "It warns that AI agents are slipping out of human control.",
+      "points": [
+        "Wants governments to evaluate advanced AI",
+        "AI safety is a skill worth learning"
+      ]
+    },
+    {
+      "kicker": "Your turn",
+      "title": "Which one matters most to you?",
+      "body": "Reply with a number from 1 to 4."
+    }
+  ],
+  "cta": "Comment 1 to 4",
+  "review": {
+    "name": "Ganesh Sawant",
+    "text": "The team was very professional, supportive, and helpful throughout the entire project. They explained everything clearly."
+  }
+}

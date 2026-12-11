@@ -359,6 +359,36 @@
     "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@b71ef9b89d8eb2326fa2765775e390dfad057c4f/posts/2026-12-10-tech-stack-pick/slide_07.jpg"
    ],
    "permalink": "https://www.instagram.com/p/DgwkbnviLIM/"
+  },
+  {
+   "date": "2026-12-11",
+   "day": "Fri",
+   "type": "carousel",
+   "slug": "2026-12-11-this-week-in-tech",
+   "topic": "This week in tech: 531 domains targeting AI coding agents (Unit 42), Gemini agent + minis in Workspace, Nano Banana 3 in Google Search, Microsoft calls for AI laws",
+   "style": "pop",
+   "structure": "one story per slide",
+   "cta": "Comment 1 to 4",
+   "media_id": "18136799728682938",
+   "story_media_id": "18031905596941271",
+   "posted_at_ist": "19:30",
+   "news": true,
+   "source": [
+    "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+    "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+    "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers"
+   ],
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@0874a639078600ea36acb59d88cbdb686ce3d28d/posts/2026-12-11-this-week-in-tech/slide_01.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@0874a639078600ea36acb59d88cbdb686ce3d28d/posts/2026-12-11-this-week-in-tech/slide_02.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@0874a639078600ea36acb59d88cbdb686ce3d28d/posts/2026-12-11-this-week-in-tech/slide_03.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@0874a639078600ea36acb59d88cbdb686ce3d28d/posts/2026-12-11-this-week-in-tech/slide_04.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@0874a639078600ea36acb59d88cbdb686ce3d28d/posts/2026-12-11-this-week-in-tech/slide_05.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@0874a639078600ea36acb59d88cbdb686ce3d28d/posts/2026-12-11-this-week-in-tech/slide_06.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@0874a639078600ea36acb59d88cbdb686ce3d28d/posts/2026-12-11-this-week-in-tech/story.jpg"
+   ],
+   "note": "No festival today. Some candidate source pages could not be fetched (permission prompts unanswered or site blocked), so 4 stories used."
   }
  ],
  "weekly_notes": [

@@ -390,6 +390,25 @@
    ],
    "note": "No festival today. Some candidate source pages could not be fetched (permission prompts unanswered or site blocked), so 4 stories used.",
    "permalink": "https://www.instagram.com/p/Dgz5SVJjipI/"
+  },
+  {
+   "date": "2026-12-12",
+   "day": "Sat",
+   "type": "reel",
+   "slug": "2026-12-12-python-counter",
+   "topic": "30-second code tip: Python collections.Counter - most_common(2), missing key returns 0",
+   "style": "minimal",
+   "structure": "step-by-step tip",
+   "cta": "Comment A or B",
+   "media_id": "18110458082358634",
+   "story_media_id": "18405697912201792",
+   "permalink": "https://www.instagram.com/reel/Dg2d-eNi_cL/",
+   "posted_at_ist": "19:30",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@bfa3dcbfa31fb13b75a6191c5daf8a901f5abca2/posts/2026-12-12-python-counter/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@bfa3dcbfa31fb13b75a6191c5daf8a901f5abca2/posts/2026-12-12-python-counter/cover.jpg"
+   ],
+   "note": "No festival today; no confirmed major news."
   }
  ],
  "weekly_notes": [

@@ -1,0 +1,39 @@
+{
+ "type": "reel",
+ "slug": "2026-12-12-python-counter",
+ "style": "minimal",
+ "voice": "bf_emma",
+ "caption": "Still counting items with a loop and a dictionary? Python can do it in one line. 🐍\n\nfrom collections import Counter\nc = Counter([\"py\",\"js\",\"py\",\"go\",\"py\",\"js\"])\nc.most_common(2) → [('py', 3), ('js', 2)]\n\nBonus: a missing item like c[\"rust\"] gives 0, not a KeyError. Handy for coding rounds.\n\nHow do you count: A) loop + dict or B) Counter? Comment A or B 👇\n\n#python #codingtips #btechcse #bcaproject #finalyearproject #codeaj",
+ "scenes": [
+  {
+   "text": "Still counting with a loop?",
+   "vo": "Still counting items with a for loop in Python?"
+  },
+  {
+   "text": "Use Counter",
+   "sub": "from collections import Counter",
+   "vo": "Try Counter, from the collections module. It comes built in."
+  },
+  {
+   "text": "One line counts everything",
+   "sub": "c = Counter(langs)",
+   "vo": "Pass it your list, and it counts every single item for you."
+  },
+  {
+   "text": "Get the top two",
+   "sub": "c.most_common(2) → [('py', 3), ('js', 2)]",
+   "vo": "Ask for the two most common, and you get them back with their counts."
+  },
+  {
+   "text": "Missing item? Zero.",
+   "sub": "c[\"rust\"] → 0, no KeyError",
+   "vo": "And if an item is missing, you simply get zero, not a key error."
+  },
+  {
+   "text": "Loop or Counter?",
+   "sub": "A) loop + dict   B) Counter",
+   "vo": "So which do you use, a loop or Counter? Comment A or B."
+  }
+ ],
+ "cta": "Comment A or B"
+}

@@ -1,0 +1,12 @@
+{
+  "type": "story",
+  "slug": "2026-12-13-js-quiz-answers",
+  "style": "classic",
+  "scenes": [
+    {
+      "text": "Quiz answers are in",
+      "sub": "[10, 9, 1].sort() gives [1, 10, 9] because it compares as strings. typeof null gives \"object\". Next week: a new quiz on Monday, 12:30 PM. More at quiz.codeaj.com"
+    }
+  ],
+  "cta": "Reply your score"
+}

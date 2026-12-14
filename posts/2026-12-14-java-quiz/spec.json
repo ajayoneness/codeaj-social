@@ -1,0 +1,60 @@
+{
+  "type": "carousel",
+  "slug": "2026-12-14-java-quiz",
+  "style": "poster",
+  "cta": "Comment your score",
+  "review": {
+    "name": "Ganesh Sawant",
+    "text": "The team was very professional, supportive, and helpful throughout the entire project. They explained everything clearly."
+  },
+  "slides": [
+    {
+      "kicker": "Java quiz",
+      "title": "Is 128 == 128 in Java?",
+      "body": "Two Java traps. Guess before you swipe."
+    },
+    {
+      "kicker": "Question 1",
+      "title": "What prints?",
+      "code": "String a = \"code\";\nString b = new String(\"code\");\nSystem.out.println(a == b);\nSystem.out.println(a.equals(b));",
+      "options": [
+        "true, true",
+        "false, true",
+        "false, false"
+      ]
+    },
+    {
+      "kicker": "Answer 1",
+      "title": "false, true",
+      "points": [
+        "== compares object references",
+        "equals() compares the text",
+        "new String() makes a new object"
+      ]
+    },
+    {
+      "kicker": "Question 2",
+      "title": "And this one?",
+      "code": "Integer x = 127, y = 127;\nInteger p = 128, q = 128;\nSystem.out.println(x == y);\nSystem.out.println(p == q);",
+      "options": [
+        "true, true",
+        "true, false",
+        "false, false"
+      ]
+    },
+    {
+      "kicker": "Answer 2",
+      "title": "true, false",
+      "points": [
+        "Integers -128 to 127 are cached",
+        "128 makes two objects (by default)",
+        "Compare values with equals()"
+      ]
+    },
+    {
+      "kicker": "Your turn",
+      "title": "How many did you get?",
+      "body": "Comment 0, 1 or 2. Send this to a Java friend."
+    }
+  ]
+}

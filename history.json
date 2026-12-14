@@ -423,6 +423,29 @@
       "urls": [
         "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@a53ef2f10750e1e406cf120e352bbead800a2588/posts/2026-12-13-js-quiz-answers/story.jpg"
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "day": "Mon",
+      "type": "carousel",
+      "slug": "2026-12-14-java-quiz",
+      "topic": "Java quiz guess the output: String == vs equals (false, true); Integer cache 127 vs 128 (true, false)",
+      "style": "poster",
+      "structure": "question then answer",
+      "cta": "Comment your score",
+      "media_id": "17913481125669931",
+      "story_media_id": "18084613649739938",
+      "permalink": "https://www.instagram.com/p/Dg63ib8jFvZ/",
+      "posted_at_ist": "12:30",
+      "note": "No festival; no clearly major news. Output verified with javac.",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@f37cc62f703569977cea5bee5625234265bca7a5/posts/2026-12-14-java-quiz/slide_01.jpg",
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@f37cc62f703569977cea5bee5625234265bca7a5/posts/2026-12-14-java-quiz/slide_02.jpg",
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@f37cc62f703569977cea5bee5625234265bca7a5/posts/2026-12-14-java-quiz/slide_03.jpg",
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@f37cc62f703569977cea5bee5625234265bca7a5/posts/2026-12-14-java-quiz/slide_04.jpg",
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@f37cc62f703569977cea5bee5625234265bca7a5/posts/2026-12-14-java-quiz/slide_05.jpg",
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@f37cc62f703569977cea5bee5625234265bca7a5/posts/2026-12-14-java-quiz/slide_06.jpg"
+      ]
     }
   ],
   "weekly_notes": [

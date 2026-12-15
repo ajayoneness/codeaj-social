@@ -446,6 +446,22 @@
         "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@f37cc62f703569977cea5bee5625234265bca7a5/posts/2026-12-14-java-quiz/slide_05.jpg",
         "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@f37cc62f703569977cea5bee5625234265bca7a5/posts/2026-12-14-java-quiz/slide_06.jpg"
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "day": "Tue",
+      "type": "reel",
+      "slug": "2026-12-15-ai-explain-code",
+      "topic": "AI for devs: 3 prompts to make AI explain code (line by line, what breaks if I delete this, quiz me) - project demo skipped, projects.codeaj.com fetch failed",
+      "style": "editorial",
+      "cta": "Comment EXPLAIN",
+      "media_id": "18111227510196503",
+      "story_media_id": "18124895287981492",
+      "posted_at_ist": "20:00",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@f3e800986a74e316a728dbfb3f34d0adc0f1ffc2/posts/2026-12-15-ai-explain-code/reel.mp4",
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@f3e800986a74e316a728dbfb3f34d0adc0f1ffc2/posts/2026-12-15-ai-explain-code/cover.jpg"
+      ]
     }
   ],
   "weekly_notes": [

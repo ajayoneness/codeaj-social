@@ -1,0 +1,36 @@
+{
+  "type": "reel",
+  "slug": "2026-12-15-ai-explain-code",
+  "style": "editorial",
+  "voice": "bf_emma",
+  "caption": "Don't just paste AI code. Make it explain itself first. 🧠\n\nThree prompts that turn AI into your code tutor:\n1. Explain this line by line\n2. What breaks if I delete this?\n3. Quiz me on it\n\nWhich one will you try tonight? Tell us below 👇\nComment EXPLAIN and we'll DM you more tips.\n\n#aiprojects #btechcse #bcaproject #finalyearproject #codeaj #learntocode",
+  "scenes": [
+    {
+      "text": "AI wrote your code. Do you understand it?",
+      "vo": "AI wrote your code. But do you actually understand it?"
+    },
+    {
+      "text": "Prompt 1: Explain this line by line",
+      "vo": "Prompt one. Explain this code line by line, like I'm a beginner."
+    },
+    {
+      "text": "Prompt 2: What breaks if I delete this?",
+      "vo": "Prompt two. What breaks if I delete this function? It shows how the parts connect."
+    },
+    {
+      "text": "Prompt 3: Quiz me on it",
+      "vo": "Prompt three. Ask me five questions about this code, one at a time."
+    },
+    {
+      "text": "Then answer without looking",
+      "sub": "If you can't, read it again",
+      "vo": "Then answer without looking. If you can't, read it again."
+    },
+    {
+      "text": "Which prompt will you try?",
+      "sub": "Tell us in the comments",
+      "vo": "Which one will you try tonight? Tell us in the comments."
+    }
+  ],
+  "cta": "Comment EXPLAIN"
+}

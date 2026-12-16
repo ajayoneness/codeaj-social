@@ -1,0 +1,45 @@
+{
+  "type": "reel",
+  "slug": "2026-12-16-works-on-my-machine",
+  "style": "terminal",
+  "voice": "bf_emma",
+  "cta": "Comment YES or NO",
+  "caption": "\"But it works on my machine!\" Here is the Python fix.\n\n1. Create a virtual environment: python -m venv .venv (then activate it)\n2. Save your packages: pip freeze > requirements.txt\n3. On the other laptop: pip install -r requirements.txt\n\nUse the same Python version on both, because requirements.txt does not set it for you. Save this before your next demo.\n\nHas this error ever hit you right before a demo? Comment YES or NO.\n\n#python #developerlife #codingtips #btechcse #studentdeveloper #codeaj",
+  "scenes": [
+    {
+      "text": "\"But it works on my machine!\"",
+      "sub": "Then it crashes on your friend's laptop",
+      "vo": "But it works on my machine! And then it crashes on your friend's laptop."
+    },
+    {
+      "text": "The culprit: missing packages",
+      "sub": "ModuleNotFoundError",
+      "vo": "A very common reason is simple. Your friend is missing your packages."
+    },
+    {
+      "text": "First, use a virtual environment",
+      "sub": "python -m venv .venv, then activate",
+      "vo": "First, give your project its own virtual environment, and activate it."
+    },
+    {
+      "text": "Save your package list",
+      "sub": "pip freeze > requirements.txt",
+      "vo": "Then run pip freeze, and save the list to requirements dot txt."
+    },
+    {
+      "text": "Friend runs one command",
+      "sub": "pip install -r requirements.txt",
+      "vo": "Your friend sets up their own environment, then installs everything from that file."
+    },
+    {
+      "text": "Same Python version too!",
+      "sub": "The file does not set it for you",
+      "vo": "Also match the Python version, because this file does not do that for you."
+    },
+    {
+      "text": "Ever happened before a demo?",
+      "sub": "Save this for your next submission",
+      "vo": "Has this ever hit you right before a demo? Tell me in the comments."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+ "type": "carousel",
+ "slug": "2026-12-17-viva-questions",
+ "style": "pop",
+ "cta": "Comment VIVA",
+ "review": {"name": "Ganesh Sawant", "text": "The team was very professional, supportive, and helpful throughout the entire project. They explained everything clearly."},
+ "slides": [
+  {"kicker": "Save for viva day", "title": "5 viva questions to prepare tonight", "body": "Question 1: What problem does your project solve?"},
+  {"kicker": "Question 1", "title": "What problem does it solve?", "points": ["Name the user and their exact problem", "Then say how your project fixes it"]},
+  {"kicker": "Question 2", "title": "Why this tech stack?", "points": ["Give one reason for each main tool", "Name one alternative you did not pick"]},
+  {"kicker": "Question 3", "title": "How does data flow?", "points": ["Input, processing, database, then output", "Draw it in four boxes"]},
+  {"kicker": "Question 4", "title": "What was the hardest bug?", "points": ["Say what broke and how you noticed", "Explain the cause and your fix"]},
+  {"kicker": "Question 5", "title": "What would you improve next?", "points": ["Admit one real limitation", "Suggest a practical next step"]},
+  {"kicker": "Your turn", "title": "Stuck on any of these?", "body": "Live mentorship: line-by-line code walkthrough and viva prep."}
+ ],
+ "caption": "5 viva questions to prepare tonight. Question 1: what problem does your project solve?\n\nSwipe for all five with a simple way to answer each. Practise out loud, using your own project, not a memorised script.\n\nWhich question scares you most: 1, 2, 3, 4 or 5?\n\nComment VIVA if you want help preparing.\n\n#vivapreparation #finalyearproject #btechcse #bcaproject #codingstudents #codeaj"
+}

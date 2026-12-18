@@ -1,0 +1,13 @@
+{
+  "type": "story",
+  "slug": "2026-12-18-this-week-in-tech-story",
+  "style": "minimal",
+  "caption": "Which would you build with?",
+  "scenes": [
+    {
+      "text": "Which will you try?",
+      "sub": "A: Gemini Titanium (cyber defense)\nB: Inkling Interaction (real-time voice AI)\nReply with A or B"
+    }
+  ],
+  "cta": "Reply A or B"
+}

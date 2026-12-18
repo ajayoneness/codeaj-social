@@ -1,0 +1,68 @@
+{
+  "type": "carousel",
+  "slug": "2026-12-18-this-week-in-tech",
+  "style": "minimal",
+  "caption": "Google just built an AI that hunts security bugs. Most of us can't use it yet.\n\nThis week in tech, for devs and students:\n1. Google's Gemini Titanium, a cyber-defense model. Google says it found 140 previously unknown vulnerabilities in Chrome. Access is limited to vetted partners.\n2. Thinking Machines' Inkling Interaction, an AI that listens and talks at the same time. Limited preview, API waitlist.\n\nWhich one would you build with? Reply A (Titanium) or B (Inkling). Save this for your next interview chat about AI and security.\n\nSources: Google blog (Dec 16, 2026), TechCrunch (Dec 17, 2026).\n\n#codeaj #technews #cybersecurity #aitools #btechcse #developers",
+  "slides": [
+    {
+      "kicker": "This week in tech",
+      "title": "An AI that hunts security bugs",
+      "body": "2 stories every developer and CS student should know. Dec 16 to 17, 2026."
+    },
+    {
+      "kicker": "1 · Security",
+      "title": "Google launches Gemini Titanium",
+      "body": "A frontier AI model built for cyber defense, announced Dec 16.",
+      "points": [
+        "Access only for vetted partners",
+        "Not a public chatbot"
+      ]
+    },
+    {
+      "kicker": "1 · The numbers",
+      "title": "140 new Chrome bugs found",
+      "body": "Google says Titanium found 140 previously unknown vulnerabilities in Chrome.",
+      "points": [
+        "Also: 15 minutes to a cloud bypass in a Wiz test",
+        "These are Google's own figures"
+      ]
+    },
+    {
+      "kicker": "1 · Why it matters",
+      "title": "Security skills just got hotter",
+      "body": "AI finds bugs faster. Humans still decide what is safe to ship.",
+      "points": [
+        "Learn secure coding basics now",
+        "Know how to read a CVE"
+      ]
+    },
+    {
+      "kicker": "2 · Voice AI",
+      "title": "An AI that talks while it listens",
+      "body": "Thinking Machines launched Inkling Interaction in limited preview on Dec 17.",
+      "points": [
+        "Voice, video and screen sharing",
+        "Free US web demo, API by waitlist"
+      ]
+    },
+    {
+      "kicker": "2 · Why it matters",
+      "title": "Real-time AI is coming to apps",
+      "body": "It speaks about 0.55 seconds after you stop, per the company's own test.",
+      "points": [
+        "Voice interfaces are a project idea",
+        "Start with the waitlist"
+      ]
+    },
+    {
+      "kicker": "Your turn",
+      "title": "Which would you build with?",
+      "body": "Reply A for Titanium or B for Inkling."
+    }
+  ],
+  "cta": "Reply A or B",
+  "review": {
+    "name": "Ganesh Sawant",
+    "text": "The team was very professional, supportive, and helpful throughout the entire project. They explained everything clearly."
+  }
+}

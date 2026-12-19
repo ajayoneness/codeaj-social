@@ -524,6 +524,23 @@
     "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@dd1fc817d3e46a10d71d35fdf57c48698f91b982/posts/2026-12-18-this-week-in-tech/slide_06.jpg",
     "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@dd1fc817d3e46a10d71d35fdf57c48698f91b982/posts/2026-12-18-this-week-in-tech/slide_07.jpg"
    ]
+  },
+  {
+   "date": "2026-12-19",
+   "day": "Sat",
+   "type": "reel",
+   "slug": "2026-12-19-enumerate-zip",
+   "topic": "30-second code tip: Python enumerate(start=1) and zip() instead of range(len(x)); dict(zip(names, scores))",
+   "style": "classic",
+   "structure": "step-by-step tip",
+   "cta": "Comment A or B",
+   "media_id": "18030758378937291",
+   "story_media_id": "18581273599075463",
+   "posted_at_ist": "19:30",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@7a6b9342cda01e375def3b8494995feca4e32d06/posts/2026-12-19-enumerate-zip/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@7a6b9342cda01e375def3b8494995feca4e32d06/posts/2026-12-19-enumerate-zip/cover.jpg"
+   ]
   }
  ],
  "weekly_notes": [

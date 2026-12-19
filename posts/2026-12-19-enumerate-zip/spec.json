@@ -1,0 +1,40 @@
+{
+  "type": "reel",
+  "slug": "2026-12-19-enumerate-zip",
+  "style": "classic",
+  "voice": "bf_emma",
+  "caption": "Still writing range(len(x)) in Python? There is a cleaner way. 🐍\n\nenumerate(names, start=1) gives you the number and the item. zip(names, scores) walks two lists together. Less code, fewer index bugs.\n\nSave this for your next lab. Which one do you use more, A: enumerate or B: zip?\n\n#python #pythontips #learnpython #btechcse #codeaj #codingforbeginners",
+  "scenes": [
+    {
+      "text": "Stop writing range(len(x))",
+      "sub": "Python loops, the cleaner way",
+      "vo": "Still writing range of len in your Python loops? There is a cleaner way."
+    },
+    {
+      "text": "Need the index? Use enumerate",
+      "sub": "enumerate(names, start=1)",
+      "vo": "Need the number and the item? Use enumerate. Pass start equals one to count from one."
+    },
+    {
+      "text": "Output: 1 Asha, 2 Ravi, 3 Mei",
+      "sub": "No manual counter, no off-by-one",
+      "vo": "You get one Asha, two Ravi, three Mei. No manual counter, no off by one bug."
+    },
+    {
+      "text": "Two lists? Use zip",
+      "sub": "zip(names, scores)",
+      "vo": "Two lists that belong together? Walk them in step with zip."
+    },
+    {
+      "text": "dict(zip(names, scores))",
+      "sub": "Builds {'Asha': 90, 'Ravi': 72, 'Mei': 85}",
+      "vo": "Wrap zip in dict and you get a dictionary in one line."
+    },
+    {
+      "text": "Which do you use more?",
+      "sub": "Comment A: enumerate or B: zip",
+      "vo": "Which one do you use more? Comment A for enumerate, or B for zip."
+    }
+  ],
+  "cta": "Comment A or B"
+}

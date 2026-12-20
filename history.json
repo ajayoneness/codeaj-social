@@ -541,6 +541,21 @@
     "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@7a6b9342cda01e375def3b8494995feca4e32d06/posts/2026-12-19-enumerate-zip/reel.mp4",
     "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@7a6b9342cda01e375def3b8494995feca4e32d06/posts/2026-12-19-enumerate-zip/cover.jpg"
    ]
+  },
+  {
+   "date": "2026-12-20",
+   "day": "Sun",
+   "type": "story",
+   "slug": "2026-12-20-java-quiz-answers",
+   "topic": "Sunday quiz answer reveal (Dec 14 Java quiz): String == vs equals (false, true); Integer cache 127 vs 128 (true, false); next quiz Monday 12:30",
+   "style": "poster",
+   "cta": "Reply your score",
+   "media_id": "17983694322159539",
+   "posted_at_ist": "19:30",
+   "note": "No festival; no major news found (search returned only stale results). Poster style: logo now gets a white pill on the orange cover.",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@b1432d6b9172fd0abfb3dad1828f53ce0b21ab60/posts/2026-12-20-java-quiz-answers/story.jpg"
+   ]
   }
  ],
  "weekly_notes": [
@@ -561,6 +576,12 @@
    "data": "Windsor get_data Dec 7-13 (pulled Dec 13 18:51 IST), 6 feed posts, stories not included",
    "note": "Best: git stash reel (Dec 9) reach 78, views 88, 2 likes; then Python Counter reel (Dec 12) reach 18. JS quiz carousel reach 7, AI debug reel 8, news carousel 3, tech stack carousel 2. 0 comments, saves and shares on all six, including A/B one-word prompts.",
    "next_week": "Lead reels with a concrete problem plus a one-line command or code fix (Git and Python worked). Carousels are reaching very few accounts, so put the command or payoff on slide 1 and in the first caption line."
+  },
+  {
+   "week_ending": "2026-12-20",
+   "data": "Windsor get_data Dec 14-20 (pulled Dec 20 18:51 IST), 6 feed posts, stories not included",
+   "note": "Best: Python enumerate/zip reel (Dec 19) reach 49, views 66, 2 saves (the only saves of the week). Then works-on-my-machine reel reach 13 (1 like). Carousels reached 2-5 accounts each (Java quiz 5, viva 3, news 2). 0 comments and 0 shares on all six.",
+   "next_week": "Reels with a concrete Python/Git one-liner keep winning; make Mon-Thu reels or put the payoff on frame 1 for carousels. Carousels barely reach anyone, so keep them short and put the answer or command on slide 1. Keep one-word prompts."
   }
  ]
 }

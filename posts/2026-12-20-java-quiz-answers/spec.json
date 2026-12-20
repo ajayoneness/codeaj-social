@@ -1,0 +1,13 @@
+{
+  "type": "story",
+  "slug": "2026-12-20-java-quiz-answers",
+  "style": "poster",
+  "caption": "Java quiz answers are in.",
+  "scenes": [
+    {
+      "text": "Java quiz answers",
+      "sub": "1) false, true: == compares references, equals() compares text. 2) true, false: Integers -128 to 127 are cached. New quiz Monday 12:30 PM. More at quiz.codeaj.com"
+    }
+  ],
+  "cta": "Reply your score"
+}

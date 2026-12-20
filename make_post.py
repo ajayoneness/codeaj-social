@@ -636,7 +636,7 @@ def reel_frame(sc, idx, total, cta=None):
     M = 80
     acc = T["accent"]
     top = 130 if T["decor"] != "festival" else 230
-    paste_logo(img, (W - 400) // 2, top, 400, pill=dark)
+    paste_logo(img, (W - 400) // 2, top, 400, pill=(dark or T["name"] == "poster" and (idx if total > 1 else 1) == 1))
     dx = (W - total * 34) // 2
     if total > 1:
         for i in range(total):

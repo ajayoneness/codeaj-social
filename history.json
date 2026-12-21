@@ -556,6 +556,26 @@
    "urls": [
     "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@b1432d6b9172fd0abfb3dad1828f53ce0b21ab60/posts/2026-12-20-java-quiz-answers/story.jpg"
    ]
+  },
+  {
+   "date": "2026-12-21",
+   "day": "Mon",
+   "type": "carousel",
+   "slug": "2026-12-21-python-quiz",
+   "topic": "Python quiz guess the output: late-binding lambdas -> [2, 2, 2]; [[0]*2]*3 shared rows",
+   "style": "editorial",
+   "structure": "question then answer",
+   "cta": "Comment your score",
+   "media_id": "17975431224197903",
+   "story_media_id": "17982559236154561",
+   "posted_at_ist": "12:30",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@d8675638f3caa2ee6afe11f03e42a4e86dec4495/posts/2026-12-21-python-quiz/slide_01.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@d8675638f3caa2ee6afe11f03e42a4e86dec4495/posts/2026-12-21-python-quiz/slide_02.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@d8675638f3caa2ee6afe11f03e42a4e86dec4495/posts/2026-12-21-python-quiz/slide_03.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@d8675638f3caa2ee6afe11f03e42a4e86dec4495/posts/2026-12-21-python-quiz/slide_04.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@d8675638f3caa2ee6afe11f03e42a4e86dec4495/posts/2026-12-21-python-quiz/slide_05.jpg"
+   ]
   }
  ],
  "weekly_notes": [

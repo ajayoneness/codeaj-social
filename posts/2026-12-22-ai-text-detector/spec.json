@@ -1,0 +1,39 @@
+{
+  "type": "reel",
+  "slug": "2026-12-22-ai-text-detector",
+  "style": "terminal",
+  "voice": "bf_emma",
+  "caption": "Can a program tell if ChatGPT wrote your assignment? 🤖\n\nThis final year project does it with 32 writing features, a Random Forest and SHAP. It colours every sentence red (machine-like) or green (human-like), then shows the top 5 reasons behind the verdict. CPU only, no GPU.\n\nWould your guide approve this one? Reply YES or NO 👇\nProject: projects.codeaj.com (AI-Generated Text Detection)\n\n#finalyearproject #aiprojects #machinelearning #btechcse #bcaproject #codeaj",
+  "scenes": [
+    {
+      "text": "Can code spot AI-written text?",
+      "vo": "Can code tell if an AI wrote your text?"
+    },
+    {
+      "text": "Paste text. Get a verdict.",
+      "sub": "AI or human, with a confidence score",
+      "vo": "Paste any paragraph, and this Python project gives you a verdict with a confidence score."
+    },
+    {
+      "text": "Red = machine-like. Green = human-like.",
+      "sub": "Sentence by sentence",
+      "vo": "Every sentence is coloured. Red looks machine written, green looks human."
+    },
+    {
+      "text": "32 writing features",
+      "sub": "readability · POS ratios · punctuation",
+      "vo": "It reads thirty two writing features, like readability, word types and punctuation."
+    },
+    {
+      "text": "SHAP shows the top 5 reasons",
+      "sub": "No black box. CPU only.",
+      "vo": "And SHAP shows the top five reasons behind every verdict. No black box, and no GPU."
+    },
+    {
+      "text": "Would your guide approve? Reply YES or NO",
+      "sub": "projects.codeaj.com",
+      "vo": "Would your guide approve this one? Reply yes or no."
+    }
+  ],
+  "cta": "Reply YES or NO"
+}

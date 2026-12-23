@@ -1,0 +1,40 @@
+{
+  "type": "reel",
+  "slug": "2026-12-23-git-reflog",
+  "style": "pop",
+  "voice": "bf_emma",
+  "cta": "Comment GIT",
+  "scenes": [
+    {
+      "text": "Ran git reset --hard by mistake?",
+      "sub": "Your commits are not gone.",
+      "vo": "Ran git reset hard by mistake? Your commits are not gone."
+    },
+    {
+      "text": "Step 1: git reflog",
+      "sub": "Lists where HEAD has been",
+      "vo": "Step one. Type git reflog. It lists every place your HEAD has been, newest first."
+    },
+    {
+      "text": "Find the line before the mistake",
+      "sub": "Look for HEAD@{1}, HEAD@{2}...",
+      "vo": "Find the entry from just before the mistake. It looks like HEAD at one, or HEAD at two."
+    },
+    {
+      "text": "Step 2: git reset --hard HEAD@{1}",
+      "sub": "Back to where you were",
+      "vo": "Step two. Run git reset hard, followed by that entry. Your work comes right back."
+    },
+    {
+      "text": "Your Git safety net",
+      "sub": "Save this for the day you need it",
+      "vo": "Reflog is your Git safety net. Save this for the day you need it."
+    },
+    {
+      "text": "Comment GIT",
+      "sub": "for more Git rescues",
+      "vo": "Comment GIT, and I will share more Git rescue tricks."
+    }
+  ],
+  "caption": "Ran git reset --hard and lost your commits? They are probably still there.\n\n1) git reflog shows every place HEAD has been.\n2) Find the entry from just before the mistake, like HEAD@{1}.\n3) git reset --hard HEAD@{1} takes you back.\n\nSave this for the day you need it. Have you ever lost work to a Git mistake? Tell us in the comments.\n\nComment GIT for more Git rescue tricks.\n\n#git #github #learncoding #developers #programming #codeaj #btechcse"
+}

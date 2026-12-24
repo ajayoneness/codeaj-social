@@ -1,0 +1,81 @@
+{
+  "type": "carousel",
+  "slug": "2026-12-24-git-cheat-sheet",
+  "style": "minimal",
+  "cta": "Comment GIT",
+  "review": {
+    "name": "Ganesh Sawant",
+    "text": "The team was very professional, supportive, and helpful throughout the entire project. They explained everything clearly."
+  },
+  "slides": [
+    {
+      "kicker": "Git cheat sheet",
+      "title": "Git commands to save today",
+      "body": "7 commands, one job each. Swipe."
+    },
+    {
+      "kicker": "1 · Save work",
+      "title": "Stage and commit",
+      "code": "git add .\ngit commit -m \"add login page\"",
+      "points": [
+        "Commit small, message says what changed"
+      ]
+    },
+    {
+      "kicker": "2 · Branch",
+      "title": "Try ideas safely",
+      "code": "git switch -c feature/login\ngit switch main",
+      "points": [
+        "New branch, main stays clean"
+      ]
+    },
+    {
+      "kicker": "3 · Undo a file",
+      "title": "Throw away edits",
+      "code": "git restore app.py",
+      "points": [
+        "Brings the file back to last commit",
+        "Edits are lost, so be sure"
+      ]
+    },
+    {
+      "kicker": "4 · Undo a commit",
+      "title": "Reverse it safely",
+      "code": "git revert HEAD",
+      "points": [
+        "Adds a new commit that cancels the last"
+      ]
+    },
+    {
+      "kicker": "5 · Pause work",
+      "title": "Switch tasks fast",
+      "code": "git stash\ngit stash pop",
+      "points": [
+        "Stash hides changes, pop brings them back"
+      ]
+    },
+    {
+      "kicker": "6 · Sync",
+      "title": "Stay up to date",
+      "code": "git pull --rebase\ngit push -u origin feature/login",
+      "points": [
+        "Pull first, then push your branch"
+      ]
+    },
+    {
+      "kicker": "7 · Rescue",
+      "title": "Lost a commit?",
+      "code": "git reflog",
+      "points": [
+        "Lists where HEAD has been",
+        "Copy the hash, then git switch -c rescue <hash>"
+      ]
+    },
+    {
+      "kicker": "Your turn",
+      "title": "Which one will you use first?",
+      "body": "Reply with a number 1 to 7. Stuck on Git in your project? Live mentorship covers it."
+    }
+  ],
+  "caption": "7 Git commands to save today. Commit, branch, undo a file, undo a commit, stash, sync and rescue a lost commit.\n\nSwipe for the exact command and a one-line reason for each. Try them in a practice repo first.\n\nWhich number will you use first, 1 to 7?\n\nComment GIT if you want the next cheat sheet.\n\n#git #github #btechcse #bcaproject #codingstudents #codeaj"
+}

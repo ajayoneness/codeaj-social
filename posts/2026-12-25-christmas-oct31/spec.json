@@ -1,0 +1,60 @@
+{
+  "type": "carousel",
+  "slug": "2026-12-25-christmas-oct31",
+  "style": "festival",
+  "festival": "Christmas",
+  "caption": "Merry Christmas from CodeAj! 🎄 Why do programmers mix up Halloween and Christmas? Because Oct 31 = Dec 25.\n\nOct = octal (base 8), Dec = decimal (base 10). In Python: int(\"31\", 8) gives 25. Check it yourself, then try the quiz on slide 5.\n\nWhat did you get for the quiz? Tell us in the comments, and send this to the friend who still debugs on holidays.\n\nComment XMAS and we will send you a small coding challenge for the break.\n\n#MerryChristmas #python #programminghumor #btechcse #codeaj #learntocode",
+  "slides": [
+    {
+      "kicker": "Merry Christmas",
+      "title": "Oct 31 = Dec 25?",
+      "body": "Yes. And it is real maths, not a joke."
+    },
+    {
+      "kicker": "Run it",
+      "title": "Python proves it",
+      "code": "print(int(\"31\", 8))\nprint(oct(25))",
+      "points": [
+        "Output: 25 and 0o31",
+        "Oct = base 8. Dec = base 10."
+      ]
+    },
+    {
+      "kicker": "Why it works",
+      "title": "31 in octal is 25",
+      "points": [
+        "3 x 8 + 1 = 25",
+        "So Oct 31 equals Dec 25"
+      ]
+    },
+    {
+      "kicker": "Christmas quiz",
+      "title": "What does this print?",
+      "code": "print(0o17 + 0b101)",
+      "options": [
+        "20",
+        "22",
+        "Error"
+      ]
+    },
+    {
+      "kicker": "Answer: A",
+      "title": "20",
+      "body": "0o17 is 15 in octal. 0b101 is 5 in binary. 15 + 5 = 20."
+    },
+    {
+      "kicker": "Your gift to yourself",
+      "title": "3 dev gifts for 2026",
+      "points": [
+        "Commit code every day",
+        "Learn one new Git command a week",
+        "Explain your project out loud"
+      ]
+    }
+  ],
+  "cta": "Comment XMAS",
+  "review": {
+    "name": "Ganesh Sawant",
+    "text": "They explained everything clearly."
+  }
+}

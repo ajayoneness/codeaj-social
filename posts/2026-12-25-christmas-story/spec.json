@@ -1,0 +1,14 @@
+{
+  "type": "story",
+  "slug": "2026-12-25-christmas-story",
+  "style": "festival",
+  "festival": "Christmas",
+  "caption": "Merry Christmas from CodeAj!",
+  "scenes": [
+    {
+      "text": "Merry Christmas! Why is Oct 31 = Dec 25?",
+      "sub": "Hint: int(\"31\", 8)"
+    }
+  ],
+  "cta": "Reply with your guess"
+}

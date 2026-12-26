@@ -1,0 +1,39 @@
+{
+  "type": "reel",
+  "slug": "2026-12-26-sorted-key",
+  "style": "classic",
+  "structure": "before vs after",
+  "voice": "bf_emma",
+  "cta": "Comment SORT",
+  "caption": "Still writing a loop to find the top scorer? Python does it in one line.\n\nsorted(students, key=lambda s: s[1], reverse=True) sorts by any field you choose.\nmax(students, key=lambda s: s[1]) returns the top item directly.\nsorted(words, key=len) sorts by length: ['fig', 'pear', 'banana'].\n\nWhich Python one-liner saved you the most time? Tell us below.\n\nComment SORT and we will send you a 5-question key= practice set.\n\n#python #pythontips #learnpython #btechcse #codeaj #finalyearproject",
+  "scenes": [
+    {
+      "text": "Stop sorting by hand in Python",
+      "vo": "Still writing a loop to find the top scorer? Stop."
+    },
+    {
+      "text": "Before: 6 lines of loop",
+      "sub": "best = None, for, if, compare, update",
+      "vo": "Most beginners write a loop, a variable, an if, and a comparison."
+    },
+    {
+      "text": "After: max(data, key=...)",
+      "sub": "One line. Same answer.",
+      "vo": "Instead, pass a key function to max. One line, same answer."
+    },
+    {
+      "text": "sorted(data, key=len)",
+      "sub": "fig, pear, banana",
+      "vo": "Sorted takes a key too. Sort words by length, and fig comes before pear, then banana."
+    },
+    {
+      "text": "Add reverse=True for high to low",
+      "sub": "Ravi 91, Asha 82, Meena 76",
+      "vo": "Add reverse equals true, and the highest score comes first."
+    },
+    {
+      "text": "key= is your sorting superpower",
+      "vo": "Remember, key tells Python what to compare. Comment, sort, for a practice set."
+    }
+  ]
+}

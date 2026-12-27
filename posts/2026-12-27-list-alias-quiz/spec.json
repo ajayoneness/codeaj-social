@@ -1,0 +1,13 @@
+{
+  "type": "story",
+  "slug": "2026-12-27-list-alias-quiz",
+  "style": "poster",
+  "caption": "Sunday quiz: a = [1, 2, 3], b = a, b += [4]. What does print(a) show? Reply A or B. Answer tomorrow.",
+  "scenes": [
+    {
+      "text": "Python quiz: print(a)?",
+      "sub": "a = [1, 2, 3]; b = a; b += [4]. A) [1, 2, 3] or B) [1, 2, 3, 4]? Answer Monday."
+    }
+  ],
+  "cta": "Reply A or B"
+}

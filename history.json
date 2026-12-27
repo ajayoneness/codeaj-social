@@ -659,6 +659,21 @@
     "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@79cbedc5f492e1ba73582ae154cc7b9582eae924/posts/2026-12-26-sorted-key/reel.mp4",
     "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@79cbedc5f492e1ba73582ae154cc7b9582eae924/posts/2026-12-26-sorted-key/cover.jpg"
    ]
+  },
+  {
+   "date": "2026-12-27",
+   "day": "Sun",
+   "type": "story",
+   "slug": "2026-12-27-list-alias-quiz",
+   "topic": "Sunday quiz story: list aliasing (a=[1,2,3]; b=a; b+=[4]; print(a) -> [1, 2, 3, 4]); answer to reveal Monday",
+   "style": "poster",
+   "cta": "Reply A or B",
+   "media_id": "18043145666909163",
+   "posted_at_ist": "19:30",
+   "note": "No festival; no clearly major verified news. Weekly review skipped: Windsor reads paused (Free plan limit of 1 account, 5 connected).",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@809ae1521049fe32baf0943724fec406d89e0fa2/posts/2026-12-27-list-alias-quiz/story.jpg"
+   ]
   }
  ],
  "weekly_notes": [
@@ -685,6 +700,12 @@
    "data": "Windsor get_data Dec 14-20 (pulled Dec 20 18:51 IST), 6 feed posts, stories not included",
    "note": "Best: Python enumerate/zip reel (Dec 19) reach 49, views 66, 2 saves (the only saves of the week). Then works-on-my-machine reel reach 13 (1 like). Carousels reached 2-5 accounts each (Java quiz 5, viva 3, news 2). 0 comments and 0 shares on all six.",
    "next_week": "Reels with a concrete Python/Git one-liner keep winning; make Mon-Thu reels or put the payoff on frame 1 for carousels. Carousels barely reach anyone, so keep them short and put the answer or command on slide 1. Keep one-word prompts."
+  },
+  {
+   "week_ending": "2026-12-27",
+   "data": "Unavailable: Windsor get_data refused (reads paused, 5 accounts connected vs 1 on Free plan).",
+   "note": "No metrics this week.",
+   "next_week": "Monday Dec 28 quiz reveal: Sunday story answer is B, [1, 2, 3, 4] (b += [4] mutates the shared list; b = b + [4] would not). Keep one-word A/B prompts and Python/Git one-liner reels."
   }
  ]
 }

@@ -1,0 +1,61 @@
+{
+  "type": "carousel",
+  "slug": "2026-12-28-sql-null-join-quiz",
+  "style": "terminal",
+  "caption": "Can your SQL beat NULL? Most people miss question 1.\n\nTwo guess-the-output questions: NOT IN with a NULL, and JOIN vs LEFT JOIN row counts. Swipe for the answers and the one-line fix.\n\nYesterday's story answer: B, [1, 2, 3, 4]. b += [4] changes the shared list.\n\nHow many did you get right, 0, 1 or 2? Comment your score.\n\n#sql #codingquiz #btechcse #bcaproject #codeaj #learnsql",
+  "slides": [
+    {
+      "kicker": "SQL quiz",
+      "title": "2 queries. Guess the output",
+      "body": "One has a NULL trap. Answer before you swipe."
+    },
+    {
+      "kicker": "Question 1",
+      "title": "What does this return?",
+      "code": "-- a.id: 1, 2, 3\n-- b.id: 1, NULL\nSELECT id FROM a\nWHERE id NOT IN (\n  SELECT id FROM b\n);",
+      "options": [
+        "2 and 3",
+        "Only 3",
+        "No rows",
+        "Error"
+      ]
+    },
+    {
+      "kicker": "Answer: C",
+      "title": "No rows",
+      "points": [
+        "id NOT IN (1, NULL) is never true",
+        "Fix: use NOT EXISTS instead"
+      ]
+    },
+    {
+      "kicker": "Question 2",
+      "title": "How many rows come back?",
+      "code": "-- s: Asha CS, Ravi IT, Mia CS\n-- d: CS, EC\nSELECT COUNT(*) FROM s\nLEFT JOIN d ON s.dept = d.dept;\n-- same query with plain JOIN?",
+      "options": [
+        "3 and 2",
+        "3 and 3",
+        "2 and 2",
+        "3 and 6"
+      ]
+    },
+    {
+      "kicker": "Answer: A",
+      "title": "3 and 2",
+      "points": [
+        "LEFT JOIN keeps Ravi, who has no match",
+        "JOIN drops him, so only 2 rows"
+      ]
+    },
+    {
+      "kicker": "Yesterday's story",
+      "title": "Answer: B",
+      "body": "a = [1, 2, 3]; b = a; b += [4]. Both names share one list, so a prints [1, 2, 3, 4]."
+    }
+  ],
+  "cta": "Comment your score",
+  "review": {
+    "name": "Ganesh Sawant",
+    "text": "The team was very professional, supportive, and helpful throughout the entire project. They explained everything clearly."
+  }
+}

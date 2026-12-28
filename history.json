@@ -674,6 +674,28 @@
    "urls": [
     "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@809ae1521049fe32baf0943724fec406d89e0fa2/posts/2026-12-27-list-alias-quiz/story.jpg"
    ]
+  },
+  {
+   "date": "2026-12-28",
+   "day": "Mon",
+   "type": "carousel",
+   "slug": "2026-12-28-sql-null-join-quiz",
+   "topic": "SQL quiz guess the output: NOT IN with NULL -> no rows; LEFT JOIN vs JOIN counts -> 3 and 2; reveal of Sunday story answer B [1, 2, 3, 4]",
+   "style": "terminal",
+   "structure": "question then answer",
+   "cta": "Comment your score",
+   "media_id": "18021688310973022",
+   "story_media_id": "17927921373465495",
+   "posted_at_ist": "12:30",
+   "note": "No festival; no clearly major verified news found (search returned only aggregators). Windsor get_data reads still paused, so no metrics.",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@eabaa883dc3e18641574e37ddd4e59ab74f786f0/posts/2026-12-28-sql-null-join-quiz/slide_01.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@eabaa883dc3e18641574e37ddd4e59ab74f786f0/posts/2026-12-28-sql-null-join-quiz/slide_02.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@eabaa883dc3e18641574e37ddd4e59ab74f786f0/posts/2026-12-28-sql-null-join-quiz/slide_03.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@eabaa883dc3e18641574e37ddd4e59ab74f786f0/posts/2026-12-28-sql-null-join-quiz/slide_04.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@eabaa883dc3e18641574e37ddd4e59ab74f786f0/posts/2026-12-28-sql-null-join-quiz/slide_05.jpg",
+    "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@eabaa883dc3e18641574e37ddd4e59ab74f786f0/posts/2026-12-28-sql-null-join-quiz/slide_06.jpg"
+   ]
   }
  ],
  "weekly_notes": [

@@ -1,0 +1,39 @@
+{
+  "type": "reel",
+  "slug": "2026-12-29-ai-break-my-code",
+  "style": "pop",
+  "voice": "bf_emma",
+  "caption": "Your code works on your test. Will it work on everyone else's? 🔥\n\nAsk AI to break it before your guide does:\n1. \"List 5 inputs that would break this function.\"\n2. \"Write tests for those inputs.\"\n3. Run them yourself. Never trust, always run.\n\nEmpty list, zero, negative number, huge input. These four catch most beginner bugs.\n\nWhich one has broken your code before? Tell us below 👇\nComment BREAK and we'll DM you more tips.\n\n#aiprojects #btechcse #learntocode #finalyearproject #codeaj #softwaretesting",
+  "scenes": [
+    {
+      "text": "Your code works. Are you sure?",
+      "vo": "Your code works. Are you sure?"
+    },
+    {
+      "text": "Step 1: Ask AI to break it",
+      "sub": "\"List 5 inputs that would break this function\"",
+      "vo": "Step one. Ask AI to break it. List five inputs that would break this function."
+    },
+    {
+      "text": "Step 2: Turn them into tests",
+      "sub": "\"Write tests for those inputs\"",
+      "vo": "Step two. Ask it to turn those inputs into tests."
+    },
+    {
+      "text": "Step 3: Run them yourself",
+      "sub": "Never trust. Always run.",
+      "vo": "Step three. Run the tests yourself. Never trust, always run."
+    },
+    {
+      "text": "Try: empty, zero, negative, huge",
+      "sub": "These catch most beginner bugs",
+      "vo": "Start with empty, zero, negative, and huge inputs. They catch most beginner bugs."
+    },
+    {
+      "text": "Which one broke your code?",
+      "sub": "Comment BREAK for more tips",
+      "vo": "Which one broke your code before? Comment, break, and tell us."
+    }
+  ],
+  "cta": "Comment BREAK"
+}

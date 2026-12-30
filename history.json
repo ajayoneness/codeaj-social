@@ -711,6 +711,21 @@
         "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@8737fcb52909729ab5a11ff4d0532ee3041a66c4/posts/2026-12-29-ai-break-my-code/reel.mp4",
         "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@8737fcb52909729ab5a11ff4d0532ee3041a66c4/posts/2026-12-29-ai-break-my-code/cover.jpg"
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "day": "Wed",
+      "type": "reel",
+      "slug": "2026-12-30-debugging-stages",
+      "topic": "Dev & student life: the 5 stages of debugging (typo, computer is wrong, print everywhere, read the error, missing comma); tip: read the error's last line first",
+      "style": "editorial",
+      "cta": "Comment BUG",
+      "media_id": "18699402406028089",
+      "story_media_id": "18122762699083520",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@d7074fe44f02494655a153b98a5a1c76d4833c07/posts/2026-12-30-debugging-stages/reel.mp4",
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@d7074fe44f02494655a153b98a5a1c76d4833c07/posts/2026-12-30-debugging-stages/cover.jpg"
+      ]
     }
   ],
   "weekly_notes": [

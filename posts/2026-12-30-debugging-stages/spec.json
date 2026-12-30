@@ -1,0 +1,45 @@
+{
+  "type": "reel",
+  "slug": "2026-12-30-debugging-stages",
+  "style": "editorial",
+  "voice": "bf_emma",
+  "cta": "Comment BUG",
+  "caption": "The 5 stages of debugging, every student developer knows them.\n\n1. \"It's probably a typo.\"\n2. \"The computer is wrong.\"\n3. Add print statements everywhere.\n4. Finally read the error message.\n5. It was a missing comma all along.\n\nTip: before you change any code, read the last line of the error out loud. It usually tells you the file and the line.\n\nWhich stage are you in right now? Comment BUG and tell us your worst bug ever 👇\n\n#developerlife #studentdeveloper #debugging #btechcse #codingmemes #codeaj",
+  "scenes": [
+    {
+      "text": "The 5 stages of debugging",
+      "sub": "Every student developer knows them",
+      "vo": "The five stages of debugging. Every student developer knows them."
+    },
+    {
+      "text": "Stage 1: It's just a typo",
+      "sub": "Confidence: 100%",
+      "vo": "Stage one. It's probably just a typo."
+    },
+    {
+      "text": "Stage 2: The computer is wrong",
+      "sub": "My code is perfect",
+      "vo": "Stage two. The computer must be wrong. My code is perfect."
+    },
+    {
+      "text": "Stage 3: print() everywhere",
+      "sub": "print('here'), print('here2')",
+      "vo": "Stage three. Add print statements everywhere."
+    },
+    {
+      "text": "Stage 4: Read the error",
+      "sub": "It names the file and the line",
+      "vo": "Stage four. Finally read the error message. It names the file and the line."
+    },
+    {
+      "text": "Stage 5: A missing comma",
+      "sub": "Three hours. One character.",
+      "vo": "Stage five. It was a missing comma all along."
+    },
+    {
+      "text": "Which stage are you in?",
+      "sub": "Comment BUG",
+      "vo": "Which stage are you in right now? Comment bug, and tell us."
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "type": "carousel",
+  "slug": "2026-12-31-dsa-interview",
+  "style": "minimal",
+  "caption": "5 DSA interview questions, each answered in one line.\nSave this before your next placement round.\n\nTwo more things worth knowing: binary search only works on sorted data, and a hash map is O(1) on average, not always.\n\nWhich DSA topic scares you the most? Tell us in the comments.\nComment IDEAS and we will plan the next set.\n\n#dsa #codinginterview #placementprep #btechcse #codeaj",
+  "slides": [
+    {
+      "kicker": "DSA interview",
+      "title": "5 DSA questions, one-line answers",
+      "body": "Interviewers love these. Save this post."
+    },
+    {
+      "kicker": "Q1",
+      "title": "Array vs linked list?",
+      "points": [
+        "Array: O(1) access by index.",
+        "Linked list: O(1) insert at a known node."
+      ]
+    },
+    {
+      "kicker": "Q2",
+      "title": "When does binary search work?",
+      "points": [
+        "Only on sorted data.",
+        "Each step halves the search: O(log n)."
+      ]
+    },
+    {
+      "kicker": "Q3",
+      "title": "Stack vs queue?",
+      "points": [
+        "Stack is LIFO: undo button.",
+        "Queue is FIFO: print jobs."
+      ]
+    },
+    {
+      "kicker": "Q4",
+      "title": "Hash map lookup time?",
+      "points": [
+        "O(1) on average.",
+        "O(n) worst case, when keys collide."
+      ]
+    },
+    {
+      "kicker": "Q5",
+      "title": "BFS vs DFS?",
+      "points": [
+        "BFS uses a queue, finds shortest path.",
+        "DFS uses a stack or recursion."
+      ]
+    },
+    {
+      "kicker": "CodeAj Mentorship",
+      "title": "Know it well enough to explain it",
+      "body": "We walk you through code and viva prep in a live Google Meet session."
+    }
+  ],
+  "cta": "Comment IDEAS",
+  "review": {
+    "name": "Ganesh Sawant",
+    "text": "The team was very professional, supportive, and helpful throughout the entire project. They explained everything clearly."
+  }
+}

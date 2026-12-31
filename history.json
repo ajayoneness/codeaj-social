@@ -726,6 +726,26 @@
         "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@d7074fe44f02494655a153b98a5a1c76d4833c07/posts/2026-12-30-debugging-stages/reel.mp4",
         "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@d7074fe44f02494655a153b98a5a1c76d4833c07/posts/2026-12-30-debugging-stages/cover.jpg"
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "day": "Thu",
+      "type": "carousel",
+      "slug": "2026-12-31-dsa-interview",
+      "topic": "DSA interview questions with one-line answers: array vs linked list, binary search (sorted, O(log n)), stack vs queue, hash map O(1) avg/O(n) worst, BFS vs DFS",
+      "style": "minimal",
+      "cta": "Comment IDEAS",
+      "media_id": "18176473711472120",
+      "story_media_id": "17975252502237601",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@dd570e1f48d16c7ee80b08cb08f5107aeaef1fa9/posts/2026-12-31-dsa-interview/slide_01.jpg",
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@dd570e1f48d16c7ee80b08cb08f5107aeaef1fa9/posts/2026-12-31-dsa-interview/slide_02.jpg",
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@dd570e1f48d16c7ee80b08cb08f5107aeaef1fa9/posts/2026-12-31-dsa-interview/slide_03.jpg",
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@dd570e1f48d16c7ee80b08cb08f5107aeaef1fa9/posts/2026-12-31-dsa-interview/slide_04.jpg",
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@dd570e1f48d16c7ee80b08cb08f5107aeaef1fa9/posts/2026-12-31-dsa-interview/slide_05.jpg",
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@dd570e1f48d16c7ee80b08cb08f5107aeaef1fa9/posts/2026-12-31-dsa-interview/slide_06.jpg",
+        "https://cdn.jsdelivr.net/gh/ajayoneness/codeaj-social@dd570e1f48d16c7ee80b08cb08f5107aeaef1fa9/posts/2026-12-31-dsa-interview/slide_07.jpg"
+      ]
     }
   ],
   "weekly_notes": [
